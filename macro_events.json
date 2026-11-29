@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -101,20 +101,12 @@
       "Russia-Ukraine (2022- )"
     ],
     "hold_prob": 0.38,
-    "signals": [
-      {
-        "date": "2026-11-28",
-        "kind": "hawkish",
-        "weight": "weak",
-        "note": "GDELT tone: 3 hawkish vs 1 dovish headlines (3d)",
-        "source": "gdelt-heuristic"
-      }
-    ]
+    "signals": []
   },
   "market": {
     "brent": {
-      "last": 95.44,
-      "chg_pct": 0.88
+      "last": 90.84,
+      "chg_pct": -3.98
     },
     "usdinr": {
       "last": 92.99,
@@ -132,7 +124,7 @@
       "last": 4.94,
       "chg_pct": 1.82
     },
-    "fetched": "2026-11-28"
+    "fetched": "2026-11-29"
   },
   "headlines": {
     "iran": [
@@ -548,10 +540,9 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "upcoming": [],
     "load": {
-      "2026-11-28": 2,
       "2026-12-03": 1,
       "2026-12-05": 2
     },
@@ -573,8 +564,214 @@
     ]
   },
   "sector_news": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "items": [
+      {
+        "date": "2026-11-29",
+        "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "BSE, NSE fine JSW Dulux Rs 5.8 lakh over alleged non-compliance with board composition rules",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/paints/bse-nse-fine-jsw-dulux-rs-5-8-lakh-over-alleged-non-compliance-with-board-composition-rules/articleshow/136262647.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Electronics & PLI"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "YouTube accounts for 55% of podcast reach in India, while regional platforms drive higher daily engagement: S&amp;P",
+        "url": "https://economictimes.indiatimes.com/industry/media/entertainment/media/youtube-accounts-for-55-of-podcast-reach-in-india-while-regional-platforms-drive-higher-daily-engagement-sp/articleshow/136261729.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
+        "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136260591.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Pharma"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Shatabdi train gets a Made-in-UP innovation: Greater Noida company develops detachable brake discs that can help railway maintenance staff save 30-40 mins while replacing worn-out parts without lifting coaches",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/shatabdi-train-gets-a-made-in-up-innovation-which-saves-30-40-minutes-greater-noida-company-develops-detachable-brake-discs-that-can-help-maintenance-staff-replace-worn-out-parts-without-lifting-coaches-secures-railway-approval/slideshow/136259985.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Railways",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "India's Russian oil imports slide as Middle East supplies recover, refiners diversify crude sourcing",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/articleshow/136259788.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Oil & gas",
+          "Electronics & PLI"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "India woos global oil companies with revised deepwater auction rules; drops revenue sharing",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-makes-deepwater-oil-exploration-more-attractive-to-foreign-players-scraps-revenue-share-bidding/articleshow/136259322.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "India must shift from electronics manufacturing to owning products and intellectual property: CII",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/india-must-shift-from-electronics-manufacturing-to-owning-products-and-intellectual-property-cii/articleshow/136262318.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Electronics & PLI"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Oil & gas",
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "India's Russian oil imports slide as West Asia supplies recover, refiners diversify crude sourcing",
+        "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas",
+          "Electronics & PLI"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Grading farm produce matters as much as price discovery",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/grading-farm-produce-matters-as-much-as-price-discovery/article71755509.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "India overhauls deepwater oil block auctions to woo global majors, scraps revenue-share bidding",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/india-overhauls-deepwater-oil-block-auctions-to-woo-global-majors-scraps-revenue-share-bidding/article71756896.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Can biological inputs deliver consistent results across different soil and climatic conditions?",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/can-biological-inputs-deliver-consistent-results-across-different-soil-and-climatic-conditions/article71755311.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Mint Explainer | Why the new US tariffs are much more than structural excess capacity",
+        "url": "https://www.livemint.com/economy/us-tariffs-on-india-25-percent-trump-trade-policy-11795929367028.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "India's forex reserves hit 16-week low: Gold crash accounts for 92% of weekly decline | What's next",
+        "url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Rupee & FX"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Centre may have to trim capex to meet FY27 fiscal deficit target: NIPFP",
+        "url": "https://www.livemint.com/economy/centre-may-have-to-trim-capex-to-meet-fy27-fiscal-deficit-target-nipfp-11795780878762.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Cement & infra",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "CAG audit reports jump 60% to 249 in FY26; recoveries top Rs 4,251 crore",
+        "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/cag-audit-reports-jump-60-to-249-in-fy26-recoveries-top-rs-4251-crore/articleshow/136247986.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Public Sector Banks' aggregate net profit soars to record Rs 1.09 lakh cr",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/public-sector-banks-aggregate-net-profit-soars-to-record-rs-1-09-lakh-cr/articleshow/136245915.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Banks & NBFC",
+          "Insurance"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Delhi HC restrains Old Monk makers from bottling 'iQ' gin packaging similar to 'Greater Than' gin",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/delhi-hc-restrains-old-monk-makers-from-bottling-iq-gin-packaging-similar-to-greater-than-gin/articleshow/136243836.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Telecom"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2026-11-28",
         "title": "CV volumes likely to grow in double digits in Nov, PVs and two-wheelers in single digits: Nuvama",
@@ -587,7 +784,7 @@
       },
       {
         "date": "2026-11-28",
-        "title": "India inflation may rise in coming months on weather, supply risks: Govt report",
+        "title": "Festive demand, El Nino may stoke India's inflation in coming months: FinMin report",
         "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-inflation-may-rise-in-coming-months-on-weather-supply-risks-govt-report/articleshow/136242640.cms",
         "source": "ET economy",
         "sectors": [
@@ -713,6 +910,58 @@
       },
       {
         "date": "2026-11-28",
+        "title": "Amid raw jute price volatility, Jute Commissioner imposes stock limits for improving availability",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/amid-raw-jute-price-volatility-jute-commissioner-imposes-stock-limits-for-improving-availability/article71755042.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Upcoming Inflation prints may face upside risks due to base effect, El Nino, wedding demands: FinMin report",
+        "url": "https://www.thehindubusinessline.com/economy/upcoming-inflation-prints-may-face-upside-risks-due-to-base-effect-el-nino-wedding-demands-finmin-report/article71754621.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Labour Ministry, NHAI discuss effective implementation of Labour Codes",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/labour-ministry-nhai-discuss-effective-implementation-of-labour-codes/article71754080.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Cement & infra"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Upside risks to inflation likely in coming months on festive, wedding demand: FinMin report",
+        "url": "https://www.thehindubusinessline.com/economy/upside-risks-to-inflation-likely-in-coming-months-on-festive-wedding-demand-finmin-report/article71754064.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Commerce Secretary asks exporters to leverage FTAs",
+        "url": "https://www.thehindubusinessline.com/economy/commerce-secretary-asks-exporters-to-leverage-ftas/article71754062.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
         "title": "The new agronomist at the counter: How AI is reshaping what rural India buys",
         "url": "https://www.thehindubusinessline.com/economy/agri-business/the-new-agronomist-at-the-counter-how-ai-is-reshaping-what-rural-india-buys/article71751962.ece",
         "source": "BusinessLine economy",
@@ -729,6 +978,27 @@
         "sectors": [
           "FMCG & agri",
           "Sugar & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Economy to sustain growth momentum in Dec quarter, but near-term inflation risks persist: finance ministry review",
+        "url": "https://www.livemint.com/economy/india-economy-growth-momentum-december-quarter-near-term-inflation-risks-continue-finance-ministry-review-11795858066819.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "India inflation may rise in coming months amid festive demand, wedding season: Govt report",
+        "url": "https://www.livemint.com/economy/india-inflation-may-rise-in-coming-months-amid-festive-demand-wedding-season-govt-report-11795858979016.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Macro"
         ],
         "tone": "·"
       },
@@ -1135,289 +1405,11 @@
           "Telecom"
         ],
         "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Cipla Share Price Highlights: Cipla Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-stock-price-livestock-price-today-live-updates-27-nov-2026/liveblog/136209134.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hcl-tech-share-price-live-27-nov-2026/liveblog/136209131.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "HUL Share Price Highlights: HUL Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-live-27-nov-2026/liveblog/136209125.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-share-price-live-updates-27-nov-2026/liveblog/136209123.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-share-price-today-live-27-nov-2026/liveblog/136209120.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Metals & mining",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "BPCL Share Price Highlights: BPCL Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bpcl-stock-price-live-updates-27-nov-2026/liveblog/136209119.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Sun Pharma Share Price Highlights: Sun Pharma Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-stock-price-today-live-27-nov-2026/liveblog/136209117.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Pharma",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Infosys Share Price Highlights: Infosys Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-27-nov-2026/liveblog/136209111.cms",
-        "source": "ET markets",
-        "sectors": [
-          "IT",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-live-27-nov-2026/liveblog/136209109.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "ONGC Share Price Highlights: ONGC Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-today-live-27-nov-2026/liveblog/136209107.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "L&amp;T Share Price Highlights: L&amp;T Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/lt-share-price-today-live-updates-27-nov-2026/liveblog/136209105.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "SBI Life Share Price Highlights: SBI Life Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-stock-price-live-updates-27-nov-2026/liveblog/136209104.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-stock-price-today-live-27-nov-2026/liveblog/136209100.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Last round of US reciprocal tariffs hit sensitive export sectors; fresh ones raise concern",
-        "url": "https://www.thehindubusinessline.com/economy/last-round-of-us-reciprocal-tariffs-hit-sensitive-export-sectors-fresh-ones-raise-concern/article71751781.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "RBI pushes banks to accelerate MSME loans, promote cash-flow-based lending",
-        "url": "https://www.thehindubusinessline.com/companies/msme/rbi-pushes-banks-to-accelerate-msme-loans-promote-cash-flow-based-lending/article71751394.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "India faces uphill task in getting GI tag for its basmati rice from New Zealand",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/india-faces-uphill-task-in-getting-gi-tag-from-new-zealand-for-its-basmati-rice/article71749819.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Adani Group to list airport business in FY28; plans $140 billion capex over five years",
-        "url": "https://www.thehindubusinessline.com/companies/adani-group-to-list-airport-business-in-fy28-plans-140-billion-capex-over-five-years/article71751162.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Cement & infra",
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "CREDAI seeks lower capital gain tax, incentives for affordable housing",
-        "url": "https://www.thehindubusinessline.com/economy/credai-seeks-lower-capital-gain-tax-incentives-for-affordable-housing/article71750846.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Realty"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Air India urges pilots to improve fuel efficiency amid cost-saving push",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-urges-pilots-to-improve-fuel-efficiency-amid-cost-saving-push/article71750621.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "INERA launches new crop solutions for farmers",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/inera-launches-new-crop-solutions-for-farmers/article71750345.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Indian exporters leave FTA benefits untapped as partner countries gain more, says RBI chief",
-        "url": "https://www.thehindubusinessline.com/economy/indian-exporters-leave-fta-benefits-untapped-as-partner-countries-gain-more-says-rbi-chief/article71750053.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Banks & NBFC",
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "US-India trade deal nearing closure, EU FTA possible this year, says the commerce minister",
-        "url": "https://www.thehindubusinessline.com/economy/us-india-trade-deal-nearing-closure-eu-fta-possible-this-year-says-goyal/article71749752.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "CTC dust prices rise on demand from blenders at Kochi auctions",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/ctc-dust-prices-rise-on-demand-from-blenders-at-kochi-auctions/article71749656.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "India-US trade pact and tariffs: An explainer",
-        "url": "https://www.thehindubusinessline.com/economy/india-us-trade-pact-and-tariffs-an-explainer/article71749577.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "India-US trade deal is close to culmination: the commerce minister",
-        "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-is-close-to-culmination-goyal/article71749552.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "India, UAE agree to boost defence ties at 14th JDCC meeting in Abu Dhabi",
-        "url": "https://www.thehindubusinessline.com/economy/india-uae-agree-to-boost-defence-ties-at-14th-jdcc-meeting-in-abu-dhabi/article71749398.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Defence",
-          "Telecom"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "China Railway Resources Group bets on Zimbabwe's gold potential with AI mining and $600 million investment plan",
-        "url": "https://www.livemint.com/economy/china-railway-resources-group-bets-on-zimbabwes-gold-potential-with-ai-mining-and-600-million-investment-plan-11795782454394.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Metals & mining",
-          "Railways"
-        ],
-        "tone": "·"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "press": [
       {
         "date": "2026-11-28",
@@ -1509,7 +1501,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
