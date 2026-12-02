@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -105,26 +105,26 @@
   },
   "market": {
     "brent": {
-      "last": 91.69,
-      "chg_pct": -4.15
+      "last": 93.01,
+      "chg_pct": -1.88
     },
     "usdinr": {
-      "last": 92.49,
-      "chg_pct": -0.54
+      "last": 92.97,
+      "chg_pct": 0.76
     },
     "indiavix": {
       "last": 15.77,
-      "chg_pct": -2.4
+      "chg_pct": -2.41
     },
     "dxy": {
-      "last": 104.69,
-      "chg_pct": 0.29
+      "last": 104.82,
+      "chg_pct": 0.1
     },
     "us10y": {
-      "last": 5.05,
-      "chg_pct": 2.58
+      "last": 5.08,
+      "chg_pct": 0.44
     },
-    "fetched": "2026-12-01"
+    "fetched": "2026-12-03"
   },
   "headlines": {
     "iran": [
@@ -540,11 +540,12 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "upcoming": [],
     "load": {
       "2026-12-03": 1,
-      "2026-12-05": 2
+      "2026-12-05": 2,
+      "2027-01-16": 1
     },
     "reported": [
       {
@@ -557,8 +558,559 @@
     ]
   },
   "sector_news": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "items": [
+      {
+        "date": "2026-12-02",
+        "title": "Steamhouse India wins Rs 409.32 cr GIDC contract for steam plant at Jambusar bulk drug park",
+        "url": "https://economictimes.indiatimes.com/industry/energy/power/steamhouse-india-wins-rs-409-32-cr-gidc-contract-for-steam-plant-at-jambusar-bulk-drug-park/articleshow/136381278.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Pharma"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "APL Apollo deal not scrapped, only restructured; acquisition objective stands: Tata Steel CEO",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/apl-apollo-deal-not-scrapped-only-restructured-acquisition-objective-stands-tata-steel-ceo/articleshow/136373227.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Metals & mining"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Pernod Ricard challenges India's hefty guarantees on bulk Scotch imports despite UK trade pact",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/pernod-ricard-challenges-indias-hefty-guarantees-on-bulk-scotch-imports-despite-uk-trade-pact/articleshow/136367312.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Honda Cars India to start exporting Alpha EV to Europe, Asia by March-end",
+        "url": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/honda-cars-india-to-start-exporting-alpha-ev-to-europe-asia-by-march-end/articleshow/136366471.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Auto",
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Chalet Hotels plans 50% boost to workforce by 2030 in India expansion, CEO says",
+        "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/chalet-hotels-plans-50-boost-to-workforce-by-2030-in-india-expansion-ceo-says/articleshow/136364444.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "US could face more serious aviation outages without immediate action, official says",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/us-aviation-system-at-risk-of-more-outages-without-urgent-modernization-warns-transportation-secretary/articleshow/136353829.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "India, US wrap up three-day talks on first phase of trade pact",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/articleshow/136385466.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "RBI MPC begins repo rate review as growth, inflation test policy stance",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-begins-repo-rate-review-as-growth-inflation-test-policy-stance/articleshow/136361034.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "Auto"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+        "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Cement & infra"
+        ],
+        "tone": "±"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
+        "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Realty"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Auto"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX",
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "RBI Deputy Governor calls for broader bond market liquidity",
+        "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-02-dec-2026/liveblog/136363142.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "FMCG & agri"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Tata Steel Share Price Live Updates: Tata Steel Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-steel-share-price-today-live-02-dec-2026/liveblog/136362994.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Metals & mining",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+        "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX",
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Adani Ent Share Price Highlights: Adani Ent. Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ent-stock-price-live-updates-02-dec-2026/liveblog/136358896.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Sun Pharma Share Price Live Updates: Sun Pharma Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-02-dec-2026/liveblog/136358894.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Pharma",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Britannia Share Price Live Updates: Britannia Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/britannia-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358884.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-live-updates-02-dec-2026/liveblog/136358878.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "FMCG & agri"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-02-dec-2026/liveblog/136358872.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "FMCG & agri"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Divis Labs Share Price Live Updates: Divis Labs Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358869.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/apollo-hospital-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358864.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Pharma",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-live-updates-02-dec-2026/liveblog/136358855.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-live-02-dec-2026/liveblog/136358846.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-today-live-02-dec-2026/liveblog/136358842.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Auto",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Infosys Share Price Highlights: Infosys Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-updates-02-dec-2026/liveblog/136358841.cms",
+        "source": "ET markets",
+        "sectors": [
+          "IT",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Eicher Motors Share Price Live Updates: Eicher Motors Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-share-price-today-live-updates-02-dec-2026/liveblog/136358839.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "L&amp;T Share Price Highlights: L&amp;T Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/lt-share-price-today-live-02-dec-2026/liveblog/136358830.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Axis Bank Share Price Live Updates: Axis Bank Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-live-updates-02-dec-2026/liveblog/136358829.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "FMCG & agri"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "HUL Share Price Live Updates: HUL Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-stock-price-live-updates-02-dec-2026/liveblog/136358828.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "ITC Share Price Highlights: ITC Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-share-price-today-live-02-dec-2026/liveblog/136358827.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "NTPC Share Price Live Updates: NTPC Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-stock-price-live-updates-02-dec-2026/liveblog/136358816.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358814.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Cipla Share Price Highlights: Cipla Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358811.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-02-dec-2026/liveblog/136358808.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "BPCL Share Price Live Updates: BPCL Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bpcl-share-price-live-02-dec-2026/liveblog/136358799.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bharti-airtel-share-price-live-02-dec-2026/liveblog/136358798.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "SBI Life Share Price Highlights: SBI Life Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-stock-price-today-live-02-dec-2026/liveblog/136358797.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-stock-price-live-updates-02-dec-2026/liveblog/136358796.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Metals & mining",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Power Grid Share Price Highlights: Power Grid Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/power-grid-stock-price-live-updates-02-dec-2026/liveblog/136358786.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Power & renewables",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Hindalco Share Price Highlights: Hindalco Stock Price History",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358785.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Two parties eye stake in SpiceJet, airline tells Govt; officials unconvinced, say sources",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/two-parties-eye-stake-in-spicejet-airline-tells-govt-officials-unconvinced/article71770267.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Makaibari farm takes Darjeeling tea heritage to a global fashion platform",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/makaibari-takes-darjeeling-tea-heritage-to-a-global-fashion-platform/article71768595.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Though organic farming potential is good, it needs better infrastructure, says Organic Tattva top officials",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/though-organic-farming-potential-is-good-it-needs-better-infrastructure-says-organic-tattva-top-officials/article71766234.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Cement & infra",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Telecom operators seek updates on upgradation of aircraft altimeters that could be affected by 5G networks",
+        "url": "https://www.thehindubusinessline.com/info-tech/telecom-operators-seek-updates-on-upgradation-of-aircraft-altimeters-that-could-be-affected-by-5g-networks/article71768980.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "L&T wins 'major' order for Bengaluru Airport expansion",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/lt-wins-major-order-for-bengaluru-airport-expansion/article71768543.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "IVPA urges dynamic duty slab system to balance farmer and consumer interests",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/ivpa-urges-dynamic-duty-slab-system-to-balance-farmer-and-consumer-interests/article71767937.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Rising inflation tests RBI MPC ahead of December policy",
+        "url": "https://www.livemint.com/economy/india-inflation-rbi-mpc-rate-hike-food-fuel-prices-11796187139360.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Private capex gathers steam as govt takes foot off the pedal",
+        "url": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Cement & infra"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2026-12-01",
         "title": "Cabinet-delegated panel approves monetisation of 3 MTNL properties worth over Rs 1,162 crore",
@@ -576,6 +1128,16 @@
         "source": "ET industry",
         "sectors": [
           "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "A guide to tracking your personal loan application status online and offline",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/a-guide-to-tracking-your-personal-loan-application-status-online-and-offline/articleshow/136333112.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Electronics & PLI"
         ],
         "tone": "·"
       },
@@ -739,429 +1301,11 @@
       },
       {
         "date": "2026-12-01",
-        "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
-        "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
-        "source": "ET markets",
+        "title": "India imports more West Asian, South American crude in November as Russian barrels turn expensive",
+        "url": "https://www.thehindubusinessline.com/economy/india-imports-more-west-asian-south-american-crude-in-november-as-russian-barrels-turn-expensive/article71764646.ece",
+        "source": "BusinessLine economy",
         "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Indian bonds inch up in thin trade ahead of RBI meet",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-up-in-thin-trade-ahead-of-rbi-meet/articleshow/136331785.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "IIFCL provides initial price guidance for debut dollar debt sale: Report",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/iifcl-provides-initial-price-guidance-for-debut-dollar-debt-sale-report/articleshow/136331654.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Rupee & FX",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Rupee & FX",
           "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Adani Ent Share Price Live Updates: Adani Ent. Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ent-share-price-today-live-01-dec-2026/liveblog/136317205.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-01-dec-2026/liveblog/136317171.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "NTPC Share Price Highlights: NTPC Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-share-price-today-live-updates-01-dec-2026/liveblog/136317120.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Rupee & FX"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "M&amp;M Share Price Highlights: M&amp;M Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/mahindra-mahindra-ltd-share-price-live-updates-01-dec-2026/liveblog/136315534.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Bloom Energy shares soar 18% after SpaceX AI data centre deal",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bloom-energy-shares-soar-18-after-spacex-ai-data-centre-deal/slideshow/136315616.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "ONGC Share Price Highlights: ONGC Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-today-live-01-dec-2026/liveblog/136314010.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Cipla Share Price Highlights: Cipla Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-live-01-dec-2026/liveblog/136314003.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Hindalco Share Price Highlights: Hindalco Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-share-price-live-updates-01-dec-2026/liveblog/136313995.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Divis Labs Share Price Highlights: Divis Labs Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-share-price-today-live-updates-01-dec-2026/liveblog/136313994.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-share-price-live-updates-01-dec-2026/liveblog/136313992.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hcl-tech-share-price-live-01-dec-2026/liveblog/136313986.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Titan Company Share Price Highlights: Titan Company Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/titan-company-stock-price-live-updates-01-dec-2026/liveblog/136313984.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "HUL Share Price Highlights: HUL Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-today-live-updates-01-dec-2026/liveblog/136313983.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313978.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-01-dec-2026/liveblog/136313977.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "FMCG & agri"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313976.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-share-price-today-live-01-dec-2026/liveblog/136313969.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-today-live-01-dec-2026/liveblog/136313968.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Infosys Share Price Highlights: Infosys Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-stock-price-today-live-01-dec-2026/liveblog/136313967.cms",
-        "source": "ET markets",
-        "sectors": [
-          "IT",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Nestle India Share Price Highlights: Nestle India Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-live-updates-01-dec-2026/liveblog/136313963.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-stock-price-today-live-01-dec-2026/liveblog/136313962.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bharti-airtel-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313959.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri",
-          "Telecom"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "BPCL Share Price Highlights: BPCL Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bpcl-share-price-today-live-updates-01-dec-2026/liveblog/136313955.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Wipro Share Price Highlights: Wipro Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/wipro-stock-price-live-updates-01-dec-2026/liveblog/136313954.cms",
-        "source": "ET markets",
-        "sectors": [
-          "IT",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-share-price-live-01-dec-2026/liveblog/136313952.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-share-price-live-updates-01-dec-2026/liveblog/136313951.cms",
-        "source": "ET markets",
-        "sectors": [
-          "IT",
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-share-price-live-updates-01-dec-2026/liveblog/136313948.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "FMCG & agri"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313944.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Hero MotoCorp Share Price Highlights: Hero MotoCorp Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hero-motocorp-share-price-today-live-updates-01-dec-2026/liveblog/136313943.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-today-live-01-dec-2026/liveblog/136313942.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "FMCG & agri"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Britannia Share Price Highlights: Britannia Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/britannia-stock-price-live-updates-01-dec-2026/liveblog/136313941.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
         ],
         "tone": "·"
       },
@@ -1192,16 +1336,6 @@
         "source": "BusinessLine economy",
         "sectors": [
           "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "India imports more West Asian, South American crude in November as Russian barrels turn expensive",
-        "url": "https://www.thehindubusinessline.com/economy/india-imports-more-west-asian-south-american-crude-in-november-as-russian-barrels-turn-expensive/article71764646.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Oil & gas"
         ],
         "tone": "·"
       },
@@ -1258,176 +1392,51 @@
           "Banks & NBFC"
         ],
         "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "India weighs easing airport access as delays hurt aircraft repair firms",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/india-weighs-easing-airport-access-as-delays-hurt-aircraft-repair-firms/article71763700.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Jute mills seek strict enforcement of stock limits to bring down raw jute prices",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/jute-mills-seek-strict-enforcement-of-stock-limits-to-bring-down-raw-jute-prices/article71763728.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Cement & infra",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
-        "url": "https://www.livemint.com/economy/india-loosens-currency-curbs-on-state-refiners-as-rupee-recovers-11796126229169.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Rupee & FX",
-          "Oil & gas"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Indigo CEO Willie Walsh faces probe over alleged workplace affair: Report",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-ceo-willie-walsh-faces-probe-over-alleged-workplace-affair-report/articleshow/136303186.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Banks & NBFC",
-          "Aviation & travel"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Private airports' revenue to grow 10-12% to Rs 27,000 crore this fiscal: Crisil",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/private-airports-revenue-to-grow-10-12-to-rs-27000-crore-this-fiscal-crisil/articleshow/136294966.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Aviation & travel",
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "IATA flags India's slot framework credibility over Mumbai-Navi Mumbai airport shift",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/iata-flags-indias-slot-framework-credibility-over-mumbai-navi-mumbai-airport-shift/articleshow/136292451.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "India may have to import iron ore by 2035 if mining of raw material does not pick up: Official",
-        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-may-have-to-import-iron-ore-by-2035-if-mining-of-raw-material-does-not-pick-up-official/articleshow/136288965.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Metals & mining"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million",
-        "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million/articleshow/136288472.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Pharma"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Maruti Suzuki inks pact with Gujarat govt to set up advanced manufacturing labs at ITIs",
-        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-inks-pact-with-gujarat-govt-to-set-up-advanced-manufacturing-labs-at-itis/articleshow/136286631.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Auto"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Blue Energy Motors launches India's first AMT-equipped LNG heavy-duty truck",
-        "url": "https://economictimes.indiatimes.com/industry/auto/lcv-hcv/blue-energy-motors-launches-indias-first-amt-equipped-lng-heavy-duty-truck/articleshow/136286196.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "IRDAI unlikely to roll back insurance distribution reforms, may soften commission norms: Emkay Report",
-        "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/irdai-unlikely-to-roll-back-insurance-distribution-reforms-may-soften-commission-norms-emkay-report/articleshow/136282861.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Banks & NBFC",
-          "Insurance"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "ICAR-CMFRI gets patent for offshore seaweed farming technology",
-        "url": "https://economictimes.indiatimes.com/news/economy/agriculture/icar-cmfri-gets-patent-for-offshore-seaweed-farming-technology/articleshow/136296565.cms",
-        "source": "ET economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "India-Canada trade pact negotiations at advanced stage, says Commerce Secretary",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-negotiations-at-advanced-stage-says-commerce-secretary/articleshow/136292659.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "press": [
       {
+        "date": "2026-12-03",
+        "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105"
+      },
+      {
         "date": "2026-12-02",
-        "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096"
+        "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104"
       },
       {
-        "date": "2026-12-01",
-        "title": "State Government Securities - Full Auction Result",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092"
+        "date": "2026-12-02",
+        "title": "Treasury Bills: Full Auction Result",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103"
       },
       {
-        "date": "2026-12-01",
-        "title": "Result of Yield/Price Based Auction of State Government Securities",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091"
+        "date": "2026-12-02",
+        "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102"
       },
       {
-        "date": "2026-12-01",
-        "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 01, 2026",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64089"
+        "date": "2026-12-02",
+        "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100"
       },
       {
-        "date": "2026-12-01",
-        "title": "Money Market Operations as on November 30, 2026",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088"
+        "date": "2026-12-02",
+        "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099"
       },
       {
-        "date": "2026-12-01",
-        "title": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087"
+        "date": "2026-12-02",
+        "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098"
       }
     ],
     "notifications": [
@@ -1469,7 +1478,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
