@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -101,7 +101,15 @@
       "Russia-Ukraine (2022- )"
     ],
     "hold_prob": 0.38,
-    "signals": []
+    "signals": [
+      {
+        "date": "2026-12-06",
+        "kind": "hawkish",
+        "weight": "weak",
+        "note": "GDELT tone: 2 hawkish vs 0 dovish headlines (3d)",
+        "source": "gdelt-heuristic"
+      }
+    ]
   },
   "market": {
     "brent": {
@@ -124,43 +132,43 @@
       "last": 5.02,
       "chg_pct": -1.06
     },
-    "fetched": "2026-12-05"
+    "fetched": "2026-12-06"
   },
   "headlines": {
-    "iran": [],
-    "india_us": [
+    "iran": [
       {
-        "date": "2026-12-03",
-        "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : the commerce minister",
-        "domain": "newsindiatimes.com",
-        "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/"
+        "date": "2026-12-05",
+        "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
+        "domain": "goskagit.com",
+        "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html"
       },
       {
-        "date": "2026-12-02",
-        "title": "India - US trade deal at advanced stage as negotiations continue in New Delhi",
-        "domain": "asianews.network",
-        "url": "https://asianews.network/india-us-trade-deal-at-advanced-stage-as-negotiations-continue-in-new-delhi/"
+        "date": "2026-12-05",
+        "title": "the US President invokes Reagan as he defends Iran war , tariffs amid political setbacks",
+        "domain": "koaa.com",
+        "url": "https://www.koaa.com/politics/the-president/trump-invokes-reagan-as-he-defends-iran-war-tariffs-amid-political-setbacks"
       },
       {
-        "date": "2026-12-02",
-        "title": "Washington new tariff wall : How should Bangladesh respond ? – Asia News Network",
-        "domain": "asianews.network",
-        "url": "https://asianews.network/washingtons-new-tariff-wall-how-should-bangladesh-respond/"
+        "date": "2026-12-05",
+        "title": "Leaders at Doha Forum voice frustration as US - Iran war and Gaza strikes drag on",
+        "domain": "dailyadvance.com",
+        "url": "http://www.dailyadvance.com/news/world/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/article_bf1aa528-5b5f-503d-aa97-9214ccb5f933.html"
       },
       {
-        "date": "2026-11-30",
-        "title": "Washington new tariff wall : How should Bangladesh respond ? | The Daily Star | US Section 301 Tariffs : What Bangladesh Exporters Need to Know",
-        "domain": "thedailystar.net",
-        "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/washingtons-new-tariff-wall-how-should-bangladesh-respond-4336991"
+        "date": "2026-12-04",
+        "title": "Beyond Israel's leadership : Delusional thinking",
+        "domain": "israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/news/437838"
       },
       {
-        "date": "2026-11-30",
-        "title": "The Middle - Power Shield : How India And Europe Are Hedging Against Both Washington And Beijing - OpEd",
-        "domain": "eurasiareview.com",
-        "url": "https://www.eurasiareview.com/30112026-the-middle-power-shield-how-india-and-europe-are-hedging-against-both-washington-and-beijing-oped/"
+        "date": "2026-12-04",
+        "title": "Tehran vows to bust US blockade . Whether the plan sails is Washington call",
+        "domain": "jpost.com",
+        "url": "http://www.jpost.com/opinion/article-916194"
       }
     ],
-    "fetched": "2026-12-05"
+    "india_us": [],
+    "fetched": "2026-12-06"
   },
   "schema": 2,
   "rates": {
@@ -534,7 +542,7 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "upcoming": [
       {
         "date": "2027-01-18",
@@ -545,24 +553,68 @@
       }
     ],
     "load": {
-      "2026-12-05": 2,
       "2026-12-08": 1,
       "2027-01-16": 1,
       "2027-01-18": 1
     },
-    "reported": [
-      {
-        "date": "2026-11-25",
-        "symbol": "ENRIN",
-        "company": "Siemens Energy India Ltd.",
-        "index": "NIFTYNEXT50",
-        "pdf": "https://nsearchives.nseindia.in/corporate/ENRIN_25112026201025_BoardMeetingOutcome25112026signed.pdf"
-      }
-    ]
+    "reported": []
   },
   "sector_news": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "items": [
+      {
+        "date": "2026-12-06",
+        "title": "Noida International Airport eyes international operations early next year: Vice Chairman Christoph Schnellmann",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/noida-international-airport-eyes-international-operations-early-next-year-vice-chairman-christoph-schnellmann/articleshow/136496168.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Organic chamomile export to Germany fetches over 70 pc higher price for Chhattisgarh produce",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/organic-chamomile-export-to-germany-fetches-over-70-pc-higher-price-for-chhattisgarh-produce/article71783235.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "India needs to diversify PDS food basket with millets and pulses: NITI Aayog-WFP report",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/india-needs-to-diversify-pds-food-basket-with-millets-and-pulses-niti-aayog-wfp-report/article71783117.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Indian govt should pass law to utilise 25% of CSR spending in agriculture, says IDH official",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-should-pass-law-to-utilise-25-of-csr-spending-in-agriculture-says-idh-official/article71780641.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2026-12-05",
         "title": "Oil firm with Indian roots is quietly building a Nigerian empire",
@@ -685,6 +737,47 @@
           "Macro"
         ],
         "tone": "+"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Government taking measures to address inflation issue, says FM the finance minister",
+        "url": "https://www.thehindubusinessline.com/economy/government-taking-measures-to-address-inflation-issue-says-fm-sitharaman/article71781221.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Kutch receives 24,752 applications for crop loss compensation as drought-hit farmers seek relief",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/kutch-receives-24752-applications-for-crop-loss-compensation-as-drought-hit-farmers-seek-relief/article71780715.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Electronics & PLI"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Cotton production shortfall projected at 38.3%; SIMA seeks extension of duty-free imports",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/cotton-production-shortfall-projected-at-383-sima-seeks-extension-of-duty-free-imports/article71780495.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Audit airports to check on time margins for aircraft landings, AAIB suggests to DGCA",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/audit-airports-to-check-on-time-margins-for-aircraft-landings-aaib-suggests-to-dgca/article71780383.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
       },
       {
         "date": "2026-12-05",
@@ -1024,81 +1117,6 @@
       },
       {
         "date": "2026-12-04",
-        "title": "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-share-price-live-04-dec-2026/liveblog/136440442.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-share-price-today-live-04-dec-2026/liveblog/136440440.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "FMCG & agri"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-share-price-today-live-04-dec-2026/liveblog/136440433.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "HUL Share Price Highlights: HUL Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-live-updates-04-dec-2026/liveblog/136440432.cms",
-        "source": "ET markets",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Sun Pharma Share Price Highlights: Sun Pharma Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-live-updates-04-dec-2026/liveblog/136440431.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Pharma",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-share-price-today-live-04-dec-2026/liveblog/136440425.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-04",
         "title": "DAP sales surge 17% in November, but farmers lift 5% less urea",
         "url": "https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece",
         "source": "BusinessLine economy",
@@ -1377,33 +1395,11 @@
           "Cement & infra"
         ],
         "tone": "−"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "Prolonged El Nino may keep milk, pulses, eggs and meat inflation elevated in India: Report",
-        "url": "https://economictimes.indiatimes.com/news/economy/agriculture/prolonged-el-nino-may-keep-milk-pulses-eggs-and-meat-inflation-elevated-in-india-report/articleshow/136412462.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Banks & NBFC",
-          "FMCG & agri",
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "India, US hold fresh talks on bilateral trade pact as negotiators seek interim deal",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-hold-fresh-talks-on-bilateral-trade-pact-as-negotiators-seek-interim-deal/articleshow/136406132.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "press": [
       {
         "date": "2026-12-05",
@@ -1470,7 +1466,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
