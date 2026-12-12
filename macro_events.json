@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -96,26 +96,26 @@
   },
   "market": {
     "brent": {
-      "last": 83.24,
-      "chg_pct": -7.7
+      "last": 84.77,
+      "chg_pct": -6.0
     },
     "usdinr": {
-      "last": 92.32,
-      "chg_pct": -0.19
+      "last": 92.42,
+      "chg_pct": -0.35
     },
     "indiavix": {
       "last": 14.85,
-      "chg_pct": 2.24
+      "chg_pct": 2.27
     },
     "dxy": {
-      "last": 105.47,
-      "chg_pct": -0.19
+      "last": 105.51,
+      "chg_pct": -0.15
     },
     "us10y": {
       "last": 4.88,
-      "chg_pct": -1.1
+      "chg_pct": -0.93
     },
-    "fetched": "2026-12-11"
+    "fetched": "2026-12-12"
   },
   "headlines": {
     "iran": [
@@ -507,7 +507,7 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-12-11",
+    "fetched": "2026-12-12",
     "upcoming": [
       {
         "date": "2027-01-18",
@@ -554,8 +554,162 @@
     ]
   },
   "sector_news": {
-    "fetched": "2026-12-11",
+    "fetched": "2026-12-12",
     "items": [
+      {
+        "date": "2026-12-12",
+        "title": "Vedanta Iron and Steel to merge three subsidiaries",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-iron-and-steel-to-merge-three-subsidiaries/articleshow/136666142.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Metals & mining"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/hc-sets-aside-vedanta-arbitration-win-on-rajasthan-oil-costs-backs-govt/articleshow/136666079.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Banks & NBFC",
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "PM the Prime Minister eyes key trade deals in global trip as US talks drag on",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "10 stocks that delivered the most consistent returns over 5 years, with up to 58% CAGR",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-stocks-that-delivered-the-most-consistent-returns-over-5-years-with-up-to-58-cagr/slideshow/136677579.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-watch-5-unique-stocks-held-by-a-single-mutual-fund-in-november-gain-up-to-119-in-fy27/slideshow/136677398.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Omnitech Engineering, Shadowfax Technologies among top 5 stocks to rally up to 187% after weak IPO listings in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/omnitech-engineering-shadowfax-technologies-among-top-5-stocks-to-rally-up-to-187-after-weak-ipo-listings-in-2026/slideshow/136675905.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27",
+        "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Rupee & FX",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "India's share in Canada's $564-billion imports just 1%, CEPA could unlock export potential: Ficci",
+        "url": "https://www.thehindubusinessline.com/economy/indias-share-in-canadas-564-billion-imports-just-1-cepa-could-unlock-export-potential-ficci/article71807111.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "IMD update: Severe cyclone Kaani crosses Maldives coast; heavy rain, winds to persist",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/imd-update-severe-cyclone-kaani-crosses-maldives-coast-heavy-rain-winds-to-persist/article71802835.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Need to strengthen primary and downstream aluminium manufacturing",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/need-to-strengthen-primary-and-downstream-aluminium-manufacturing/article71805410.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Metals & mining"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Bullet train running from Mumbai to Ahmedabad can detect earthquakes before they arrive; 28 sensors placed along the 508-km corridor will shut down power before tremors hit; check launch date",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/mumbai-ahmedabad-bullet-train-can-detect-earthquakes-before-they-come-28-sensors-placed-along-the-508-km-corridor-will-trigger-shutdowns-before-tremors-hit-check-launch-date/slideshow/136664589.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2026-12-11",
         "title": "Gen Z less likely to consider major OTT platforms, survey finds",
@@ -933,16 +1087,6 @@
       },
       {
         "date": "2026-12-11",
-        "title": "IMD update: Severe cyclone Kaani crosses Maldives coast; heavy rain, winds to persist",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/imd-update-severe-cyclone-kaani-crosses-maldives-coast-heavy-rain-winds-to-persist/article71802835.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-11",
         "title": "India, Czech Republic elevate ties to strategic partnership; agree to double bilateral trade to $8 billion by 2030: MEA",
         "url": "https://www.thehindubusinessline.com/economy/india-czech-republic-elevate-ties-to-strategic-partnership-agree-to-double-bilateral-trade-to-8-billion-by-2030-mea/article71802542.ece",
         "source": "BusinessLine economy",
@@ -1077,88 +1221,6 @@
       },
       {
         "date": "2026-12-10",
-        "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Ashiana Housing inks pact to build senior living homes with Rs 1k cr revenue potential in Bengaluru",
-        "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-inks-pact-to-build-senior-living-homes-with-rs-1k-cr-revenue-potential-in-bengaluru/articleshow/136623813.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Realty"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty",
-        "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/simpliwork-rents-3-5-lakh-sq-ft-office-space-from-tata-realty/articleshow/136623743.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Realty",
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/inox-wind-among-6-stocks-hitting-52-week-low-slipped-up-to-24-in-a-month/slideshow/136623282.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February",
-        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february/articleshow/136642536.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
-        "url": "https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Eurozone bond yields edge lower after US Treasury yields decline",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eurozone-bond-yields-edge-lower-after-us-treasury-yields-decline/articleshow/136618400.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
         "title": "India-US Energy Security Partnership focuses on oil & gas, emerging tech, critical minerals",
         "url": "https://www.thehindubusinessline.com/economy/india-us-energy-security-partnership-focuses-on-oil-gas-emerging-tech-critical-minerals/article71800960.ece",
         "source": "BusinessLine economy",
@@ -1229,36 +1291,6 @@
         "sectors": [
           "FMCG & agri",
           "Telecom"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "India's exports to FTA partners rise 22% to $42.2 billion in July-September quarter: Niti Aayog",
-        "url": "https://www.thehindubusinessline.com/economy/indias-exports-to-fta-partners-rise-22-to-422-billion-in-july-september-quarter-niti-aayog/article71799304.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "India hopes to become a hub for ship-to-ship transfers of oil",
-        "url": "https://www.thehindubusinessline.com/economy/india-hopes-to-become-a-hub-for-ship-to-ship-transfers-of-oil/article71798443.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Indian soymeal exports plunge 73.5%, dragging down H1 overall oilmeal shipments by 29%",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-soymeal-exports-plunge-735-dragging-down-h1-overall-oilmeal-shipments-by-29/article71798745.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
         ],
         "tone": "·"
       },
@@ -1354,128 +1386,93 @@
           "Macro"
         ],
         "tone": "·"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "More rice, less relief! Fresh harvests fail to ease food bills as Asia faces a weather threat it can't ignore",
-        "url": "https://economictimes.indiatimes.com/news/economy/agriculture/more-rice-less-relief-fresh-harvests-fail-to-ease-food-bills-as-asia-faces-a-weather-threat-it-cant-ignore-asian-rice-prices-indian-rice-el-nio-impact-on-rice-production-rice-supply-shortage/articleshow/136578314.cms",
-        "source": "ET economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/articleshow/136577008.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "India likely to conclude trade deal negotiations with US soon: Is New Delhi seeking a discounted tariff? | What we know",
-        "url": "https://www.livemint.com/economy/india-likely-to-conclude-trade-deal-negotiations-with-us-soon-is-new-delhi-seeking-a-discounted-tariff-what-we-know-11796786856726.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-12-11",
+    "fetched": "2026-12-12",
     "press": [
       {
         "date": "2026-12-12",
         "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
       },
       {
         "date": "2026-12-12",
         "title": "Auction of State Government Securities",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188"
       },
       {
         "date": "2026-12-11",
         "title": "RBI cancels Certificate of Registration of 36 NBFCs",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
       },
       {
         "date": "2026-12-11",
         "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185"
       },
       {
         "date": "2026-12-11",
         "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184"
       },
       {
         "date": "2026-12-11",
         "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183"
       },
       {
         "date": "2026-12-11",
         "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182"
       },
       {
         "date": "2026-12-11",
         "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181"
+        "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181"
       }
     ],
     "notifications": [
       {
-        "date": "2026-12-10",
-        "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
+        "date": "2026-11-23",
+        "title": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0"
       },
       {
-        "date": "2026-12-10",
-        "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
+        "date": "2026-11-23",
+        "title": "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0"
       },
       {
-        "date": "2026-12-10",
-        "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0"
+        "date": "2026-11-23",
+        "title": "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0"
       },
       {
-        "date": "2026-12-08",
-        "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
+        "date": "2026-11-23",
+        "title": "Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0"
       },
       {
-        "date": "2026-12-04",
-        "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0"
+        "date": "2026-11-11",
+        "title": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
       },
       {
-        "date": "2026-12-04",
-        "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0"
+        "date": "2026-11-05",
+        "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0"
       },
       {
-        "date": "2026-12-04",
-        "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Standing Liquidity Facility for Primary Dealers",
-        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0"
+        "date": "2026-11-03",
+        "title": "Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0"
       }
     ]
   },
   "index_members": {
-    "fetched": "2026-12-11",
+    "fetched": "2026-12-12",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
