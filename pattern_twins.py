@@ -42,35 +42,97 @@ def _get(url: str) -> list:
         r = requests.get(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"}, timeout=25)
         if r.ok:
             return (r.json().get("data") or {}).get("candles") or []
+        if r.status_code == 429:          # rate-limited: retrying only adds delay, go to the fallback
+            break
         time.sleep(1 + i)
     r.raise_for_status()
     return []
 
 
+def _yahoo(t0: datetime, t1: datetime, interval: str) -> pd.DataFrame:
+    """Fallback feed: Yahoo chart JSON for ^NSEI, bars stamped in IST (naive), like _frame()."""
+    import requests
+    url = (f"https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?period1={int(t0.timestamp())}"
+           f"&period2={int(t1.timestamp())}&interval={interval}")
+    r = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=25)
+    r.raise_for_status()
+    res = r.json()["chart"]["result"][0]
+    if not res.get("timestamp"):
+        return _frame([])
+    q = res["indicators"]["quote"][0]
+    d = pd.DataFrame({k: q[k] for k in ["open", "high", "low", "close"]},
+                     index=pd.to_datetime(np.array(res["timestamp"]) + res["meta"]["gmtoffset"], unit="s"))
+    return d.dropna().astype(float).sort_index()
+
+
 def _frame(c: list) -> pd.DataFrame:
     if not c:
-        return pd.DataFrame(columns=["open", "high", "low", "close"])
+        return pd.DataFrame(columns=["open", "high", "low", "close"], index=pd.DatetimeIndex([], name="t"), dtype=float)
     d = pd.DataFrame(c, columns=["t", "open", "high", "low", "close", "v", "oi"])
     d["t"] = pd.to_datetime(d.t).dt.tz_localize(None)
     return d.drop_duplicates("t").set_index("t").sort_index()[["open", "high", "low", "close"]].astype(float)
 
 
-@st.cache_data(ttl=3 * 3600, show_spinner=False)
-def load_daily(today: date) -> pd.DataFrame:
+def _daily_upstox(today: date) -> pd.DataFrame:
     parts, hi = [], today
     while hi > date(2015, 1, 1):
         lo = max(date(2015, 1, 1), hi - timedelta(days=3 * 365))
         parts.append(_frame(_get(f"https://api.upstox.com/v3/historical-candle/{NIFTY}/days/1/{hi}/{lo}")))
         hi = lo - timedelta(days=1)
-    d = pd.concat(parts)
+    return pd.concat(parts)
+
+
+def _daily_csv() -> pd.DataFrame:
+    """Last resort: the repo's own NIFTY daily file (kept current by the auto-update job)."""
+    from pathlib import Path
+    d = pd.read_csv(Path(__file__).with_name("Nifty50_till2025.csv"), parse_dates=["date"]).set_index("date")
+    return d.loc["2015-01-01":, ["open", "high", "low", "close"]].astype(float)
+
+
+@st.cache_data(ttl=3 * 3600, show_spinner=False)
+def load_daily(today: date) -> pd.DataFrame:
+    """NIFTY daily since 2015: Upstox → Yahoo → repo CSV. `.attrs['src']` names the feed used."""
+    d, src = None, "Upstox"
+    for src, fn in [("Upstox", lambda: _daily_upstox(today)),
+                    ("Yahoo", lambda: _yahoo(datetime(2015, 1, 1, tzinfo=IST), datetime.now(IST) + timedelta(days=1), "1d")),
+                    ("repo CSV", _daily_csv)]:
+        try:
+            d = fn()
+            if len(d) > 500:
+                break
+        except Exception:  # noqa: BLE001
+            d = None
+    if d is None or d.empty:
+        raise RuntimeError("NIFTY daily data unavailable from Upstox, Yahoo and the repo CSV")
     d.index = d.index.normalize()
     d = d[~d.index.duplicated(keep="last")].sort_index()
-    return d[(d.index.dayofweek < 5) & ((d.high - d.low) > 0)]
+    d = d[(d.index.dayofweek < 5) & ((d.high - d.low) > 0)]
+    now = datetime.now(IST)
+    if src == "Yahoo" and now.strftime("%H:%M") < "15:31":   # Yahoo carries today's unfinished bar; Upstox does not
+        d = d[d.index < pd.Timestamp(now.date())]
+    d.attrs["src"] = src
+    return d
+
+
+def _1m_yahoo(d0: date, d1: date) -> pd.DataFrame:
+    """Yahoo keeps 1-min bars ~30 days back and 5-min ~60 days; older days come back empty (chart is skipped)."""
+    age = (datetime.now(IST).date() - d0).days
+    interval = "1m" if age < 29 else "5m" if age < 59 else None
+    if interval is None:
+        return _frame([])
+    t0 = datetime(d0.year, d0.month, d0.day, tzinfo=IST)
+    return _yahoo(t0, datetime(d1.year, d1.month, d1.day, tzinfo=IST) + timedelta(days=1), interval)
 
 
 @st.cache_data(ttl=24 * 3600, show_spinner=False)
 def load_1m(d0: date, d1: date) -> pd.DataFrame:
-    m = _frame(_get(f"https://api.upstox.com/v3/historical-candle/{NIFTY}/minutes/1/{d1}/{d0}"))
+    try:
+        m = _frame(_get(f"https://api.upstox.com/v3/historical-candle/{NIFTY}/minutes/1/{d1}/{d0}"))
+    except Exception:  # noqa: BLE001
+        try:
+            m = _1m_yahoo(d0, d1)
+        except Exception:  # noqa: BLE001
+            m = _frame([])
     if d1 >= datetime.now(IST).date():
         try:
             m = pd.concat([m, _frame(_get(f"https://api.upstox.com/v3/historical-candle/intraday/{NIFTY}/minutes/1"))])
@@ -345,8 +407,11 @@ def render_pattern_twins():
                "colour) and trend (vs 20/50/200-DMA and 10/20/40-week averages, RSI, momentum) match it, then charts each "
                "match day and the session after it. Research: `Observe_Pattern/NIFTY_PatternTwins`. Context only — not a signal.")
     today = datetime.now(IST).date()
-    with st.spinner("Loading NIFTY daily data from Upstox…"):
+    with st.spinner("Loading NIFTY daily data…"):
         d = load_daily(today)
+    if d.attrs.get("src", "Upstox") != "Upstox":
+        st.info(f"Upstox unavailable (rate limit) — daily bars from {d.attrs['src']}; "
+                "1-min charts only for the last ~30 days (5-min to ~60).")
     c1, c2, c3, c4 = st.columns([1.2, 1.2, 1, 1])
     anchor_in = c1.date_input("Day to match", value=d.index[-1].date(), min_value=date(2022, 6, 1),
                               max_value=d.index[-1].date(), key="pt_day")

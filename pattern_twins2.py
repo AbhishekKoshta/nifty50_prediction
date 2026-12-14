@@ -352,8 +352,11 @@ def render_pattern_twins2():
                "Charts show both pattern days + the next session. Research: `Observe_Pattern/NIFTY_PatternTwins`. "
                "Context only — not a signal.")
     today = datetime.now(IST).date()
-    with st.spinner("Loading NIFTY daily data from Upstox…"):
+    with st.spinner("Loading NIFTY daily data…"):
         d = load_daily(today)
+    if d.attrs.get("src", "Upstox") != "Upstox":
+        st.info(f"Upstox unavailable (rate limit) — daily bars from {d.attrs['src']}; "
+                "1-min charts only for the last ~30 days (5-min to ~60).")
     c1, c2, c3, c4, c5 = st.columns([1.2, 1.3, 0.8, 1, 1.1])
     anchor_in = c1.date_input("Day to match (= day 2)", value=d.index[-1].date(), min_value=date(2022, 6, 1),
                               max_value=d.index[-1].date(), key="pt2_day")
