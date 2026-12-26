@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -105,7 +105,7 @@
       "last": 5.03,
       "chg_pct": 0.0
     },
-    "fetched": "2026-12-25"
+    "fetched": "2026-12-26"
   },
   "headlines": {
     "iran": [
@@ -497,7 +497,7 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-12-25",
+    "fetched": "2026-12-26",
     "upcoming": [
       {
         "date": "2027-01-12",
@@ -606,9 +606,8 @@
       }
     ],
     "load": {
-      "2026-12-25": 3,
       "2026-12-28": 1,
-      "2026-12-30": 3,
+      "2026-12-30": 4,
       "2026-12-31": 1,
       "2027-01-07": 1,
       "2027-01-11": 1,
@@ -623,11 +622,11 @@
       "2027-01-23": 2,
       "2027-01-25": 1,
       "2027-01-27": 1,
-      "2027-01-28": 4,
+      "2027-01-28": 5,
       "2027-01-29": 3,
       "2027-02-02": 2,
       "2027-02-03": 2,
-      "2027-02-05": 1
+      "2027-02-05": 2
     },
     "reported": [
       {
@@ -654,8 +653,143 @@
     ]
   },
   "sector_news": {
-    "fetched": "2026-12-25",
+    "fetched": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "title": "Beyond Hormuz: Energy beneath our seas and above our fields",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-invests-1-lakh-crore-in-offshore-energy-and-compressed-biogas-to-boost-energy-security/articleshow/137048423.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "India-US trade deal: What India held on to",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "IT"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+        "url": "Lu Wang",
+        "source": "ET markets",
+        "sectors": [
+          "Electronics & PLI"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/kavach-signalling-upgrades-help-cut-consequential-train-accidents-by-95-in-a-decade/article71858429.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Railways",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-suspended-at-srinagar-airport-for-2nd-consecutive-day-amid-snowfall/article71858397.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Indian animal agriculture in 2026: Key trends, challenges, and the road ahead for 2027",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-animal-agriculture-in-2026-key-trends-challenges-and-the-road-ahead-for-2027/article71857237.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
+        "url": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Electronics & PLI"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "AAI asks crisis-hit SpiceJet to vacate office space at various airports",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/aai-asks-crisis-hit-spicejet-to-vacate-office-space-at-various-airports/articleshow/137043045.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Samsonite to ramp up exports from India as FTAs open up new opportunities",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/paper-/-wood-/-glass/-plastic/-marbles/samsonite-to-ramp-up-exports-from-india-as-ftas-open-up-new-opportunities/articleshow/137038513.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Energy storage may be part of PM rooftop solar scheme if rolled out in second phase",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/energy-storage-may-be-part-of-pm-rooftop-solar-scheme-if-rolled-out-in-second-phase/articleshow/137037216.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Higher borrowing costs, rising prices to make housing demand more selective in 2027",
+        "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/higher-borrowing-costs-rising-prices-to-make-housing-demand-more-selective-in-2027/articleshow/137037148.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Realty",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2026-12-25",
         "title": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target",
@@ -709,6 +843,16 @@
       },
       {
         "date": "2026-12-25",
+        "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
         "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
         "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
         "source": "ET markets",
@@ -724,6 +868,49 @@
         "source": "ET markets",
         "sectors": [
           "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
+        "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Realty"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicles",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Auto",
+          "Defence"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Indian exporters cautious on US tariff relief for silk, apparel, carpets",
+        "url": "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
+        "url": "https://www.thehindubusinessline.com/economy/tiruppur-exports-to-us-eu-markets-may-grow-15-20-in-three-years-tea-president-km-subramanian/article71855709.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Textiles & exports"
         ],
         "tone": "·"
       },
@@ -1060,138 +1247,6 @@
       },
       {
         "date": "2026-12-24",
-        "title": "GST law amendment to validate bunched showcause notices to remove ambiguity due to contrary rulings: FM",
-        "url": "https://www.thehindubusinessline.com/economy/gst-law-amendment-to-validate-bunched-showcause-notices-to-remove-ambiguity-due-to-contrary-rulings-fm/article71853027.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "DHL Express doubles SAF offtake agreement with SAF One, securing 500,000 metric tonnes from India",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Telecom",
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
-        "url": "https://www.thehindubusinessline.com/economy/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852438.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "India trims compliance for China-linked FDI under revised SOP but no free pass yet",
-        "url": "https://www.thehindubusinessline.com/economy/india-trims-compliance-for-china-linked-fdi-under-revised-sop-but-no-free-pass-yet/article71852559.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Heavy workloads, lack of control keep 76% of women farmers disempowered: Study",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/heavy-workloads-lack-of-control-keep-76-of-women-farmers-disempowered-study/article71852144.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Power & renewables",
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "No international flight will be shifted from Mumbai airport; T1 redevelopment to be done in phases: Fadnavis",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/no-international-flight-will-be-shifted-from-mumbai-airport-t1-redevelopment-to-be-done-in-phases-fadnavis/article71852439.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "PAC seeks automatic FASTag toll refunds when highways are incomplete or unfit for use",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/pac-seeks-automatic-fastag-toll-refunds-when-highways-are-incomplete-or-unfit-for-use/article71852394.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Cement & infra"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "In last 10 years, 11 airlines shuttered operations: Govt",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/in-last-10-years-11-airlines-shuttered-operations-govt/article71852437.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Swan Defence bags Norway order for four cargo ships",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/swan-defence-bags-norway-order-for-four-cargo-ships/article71852455.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Defence"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Air India to more than double international flights from Mumbai from April 2027, strengthening city as global hub",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-more-than-double-international-flights-from-mumbai-from-april-2027-strengthening-city-as-global-hub/article71852079.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Airlines cancel 70 flights as dense fog disrupts Delhi airport operations",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/airlines-cancel-70-flights-as-dense-fog-disrupts-delhi-airport-operations/article71851947.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "India weighs easing pilot, fleet rules for new airlines, sources say",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/india-weighs-easing-pilot-fleet-rules-for-new-airlines-sources-say/article71851742.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Govt imposes antidumping duty on mobile covers from China",
-        "url": "https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
         "title": "Inflation more entrenched, food prices to remain under pressure in Dec: RBI report",
         "url": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
         "source": "Mint economy",
@@ -1315,50 +1370,6 @@
       },
       {
         "date": "2026-12-23",
-        "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Rupee dips as year-end flows, oil worries pinch",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX",
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto",
-          "Oil & gas",
-          "Power & renewables",
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-23",
         "title": "Union Budget | In green mobility drive, auto R&amp;D may get duty leeway in budget",
         "url": "https://www.livemint.com/economy/green-mobility-auto-r-d-testing-vehicles-lithium-ion-battery-budget-11797932464609.html",
         "source": "Mint economy",
@@ -1471,23 +1482,11 @@
           "Aviation & travel"
         ],
         "tone": "·"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Air India crash report will be made public once probe is complete, government says",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says/articleshow/136920024.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Banks & NBFC",
-          "Aviation & travel",
-          "Insurance"
-        ],
-        "tone": "−"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-12-25",
+    "fetched": "2026-12-26",
     "press": [
       {
         "date": "2026-12-25",
@@ -1528,11 +1527,6 @@
         "date": "2026-12-24",
         "title": "Money Market Operations as on December 23, 2026",
         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Treasury Bills: Full Auction Result",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246"
       }
     ],
     "notifications": [
@@ -1574,7 +1568,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2026-12-25",
+    "fetched": "2026-12-26",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
