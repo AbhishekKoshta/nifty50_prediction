@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -86,8 +86,8 @@
   },
   "market": {
     "brent": {
-      "last": 90.8,
-      "chg_pct": 0.17
+      "last": 87.94,
+      "chg_pct": -2.99
     },
     "usdinr": {
       "last": 92.93,
@@ -105,7 +105,7 @@
       "last": 5.03,
       "chg_pct": 0.0
     },
-    "fetched": "2026-12-26"
+    "fetched": "2026-12-27"
   },
   "headlines": {
     "iran": [
@@ -497,7 +497,7 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-12-26",
+    "fetched": "2026-12-27",
     "upcoming": [
       {
         "date": "2027-01-12",
@@ -626,7 +626,8 @@
       "2027-01-29": 3,
       "2027-02-02": 2,
       "2027-02-03": 2,
-      "2027-02-05": 2
+      "2027-02-05": 2,
+      "2027-02-10": 3
     },
     "reported": [
       {
@@ -642,19 +643,93 @@
         "company": "Apollo Hospitals Enterprise Ltd.",
         "index": "NIFTY50",
         "pdf": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf"
-      },
-      {
-        "date": "2026-12-16",
-        "symbol": "ZYDUSLIFE",
-        "company": "Zydus Lifesciences Ltd.",
-        "index": "NIFTYNEXT50",
-        "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf"
       }
     ]
   },
   "sector_news": {
-    "fetched": "2026-12-26",
+    "fetched": "2026-12-27",
     "items": [
+      {
+        "date": "2026-12-27",
+        "title": "India's oil &amp; gas sector in 2027: The big risks that haven't gone away",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "Generics &amp; innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds",
+        "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Pharma",
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/cement-makers-ramp-up-capacity-as-slower-growth-fuel-costs-squeeze-margins/articleshow/137075468.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Cement & infra"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "SASCI may see higher allocation sans relaxed conditions in FY 28 budget",
+        "url": "https://www.thehindubusinessline.com/economy/sasci-may-see-higher-allocation-sans-relaxed-conditions-in-fy-28-budget/article71861231.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-27",
+        "title": "CII seeks time-bound disposal of tax appeals, rule-based refunds, two TDS rates in budget",
+        "url": "https://www.thehindubusinessline.com/economy/cii-seeks-time-bound-disposal-of-tax-appeals-rule-based-refunds-two-tds-rates-in-budget/article71861223.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "J-K CM lauds swift response of Railways in maintaining connectivity between Jammu, Kashmir",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/j-k-cm-lauds-swift-response-of-railways-in-maintaining-connectivity-between-jammu-kashmir/articleshow/137069565.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Railways"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Mumbai New Year celebrations: Aqua and Line 1 metro rail services to run till early hours of Jan 1",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/mumbai-new-year-celebrations-aqua-and-line-1-metro-rail-services-to-run-till-early-hours-of-jan-1/articleshow/137067113.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Railways"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "TMC demands Coal Minister answer questions in Parliament on Asansol, Meghalaya mine blasts",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/tmc-demands-coal-minister-answer-questions-in-parliament-on-asansol-meghalaya-mine-blasts/articleshow/137057623.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2026-12-26",
         "title": "Beyond Hormuz: Energy beneath our seas and above our fields",
@@ -667,11 +742,41 @@
       },
       {
         "date": "2026-12-26",
+        "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
         "title": "India-US trade deal: What India held on to",
         "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
         "source": "ET economy",
         "sectors": [
           "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+        "source": "ET markets",
+        "sectors": [
+          "IT"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Defence"
         ],
         "tone": "·"
       },
@@ -698,6 +803,66 @@
       },
       {
         "date": "2026-12-26",
+        "title": "EU trade pact opens doors for Indian exporters, but tough standards pose challenge",
+        "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-denies-fund-diversion-allegations-says-efforts-underway-to-revive-airline/article71859024.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Wheat sowing falls 7.6% so far, raising output concerns",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/wheat-sowing-falls-76-so-far-raising-output-concerns/article71858895.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+        "url": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "GMR Hyd Intl Airport crosses 100-destination milestone",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/gmr-hyd-intl-airport-crosses-100-destination-milestone/article71858689.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "India-UK free trade deal implementation propels ties in 2026",
+        "url": "https://www.thehindubusinessline.com/economy/india-uk-free-trade-deal-implementation-propels-ties-in-2026/article71858570.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
         "title": "Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade",
         "url": "https://www.thehindubusinessline.com/economy/logistics/kavach-signalling-upgrades-help-cut-consequential-train-accidents-by-95-in-a-decade/article71858429.ece",
         "source": "BusinessLine economy",
@@ -714,6 +879,27 @@
         "source": "BusinessLine economy",
         "sectors": [
           "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Can regenerative agriculture make your wardrobe more sustainable?",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/can-regenerative-agriculture-make-your-wardrobe-more-sustainable/article71857337.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "Credit for farmers with no credit history: How verified crop & land data are helping lenders say yes to small farmers who have long been left out",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/credit-for-farmers-with-no-credit-history-how-verified-crop-land-data-are-helping-lenders-say-yes-to-small-farmers-who-have-long-been-left-out/article71857304.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
         ],
         "tone": "·"
       },
@@ -736,6 +922,16 @@
         "sectors": [
           "FMCG & agri",
           "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-26",
+        "title": "How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster",
+        "url": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Oil & gas"
         ],
         "tone": "·"
       },
@@ -1134,16 +1330,6 @@
       },
       {
         "date": "2026-12-24",
-        "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
         "title": "Panel seeks grade-wise MSP, national strategy to boost wool production",
         "url": "https://www.thehindubusinessline.com/economy/panel-seeks-grade-wise-msp-national-strategy-to-boost-wool-production/article71853294.ece",
         "source": "BusinessLine economy",
@@ -1181,69 +1367,6 @@
           "Banks & NBFC"
         ],
         "tone": "+"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
-        "url": "https://www.thehindubusinessline.com/economy/india-us-interim-trade-agreement-will-provide-greater-tariff-certainty-for-exports-to-the-us-some-tariff-advantage-rbi-study/article71853928.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Banks & NBFC",
-          "Telecom",
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Navi Mumbai airport handles 4.7 million passengers in one year",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/navi-mumbai-airport-handles-47-million-passengers-in-one-year/article71853862.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Air India to overhaul network, shift Europe flights from Delhi to Mumbai",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-overhaul-network-shift-europe-flights-from-delhi-to-mumbai/article71852659.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Air India to double international flights from Mumbai, expand destinations to 21",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-double-international-flights-from-mumbai-expand-destinations-to-21/article71852542.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure/article71852536.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "US, UK, China, Japan power 18.4% engineering goods export growth in April-Nov",
-        "url": "https://www.thehindubusinessline.com/economy/us-uk-china-japan-power-184-engineering-goods-export-growth-in-april-nov/article71852989.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Power & renewables",
-          "Textiles & exports"
-        ],
-        "tone": "·"
       },
       {
         "date": "2026-12-24",
@@ -1340,36 +1463,6 @@
       },
       {
         "date": "2026-12-23",
-        "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "India bonds climb as oil slide sparks bargain buying",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-23",
         "title": "Union Budget | In green mobility drive, auto R&amp;D may get duty leeway in budget",
         "url": "https://www.livemint.com/economy/green-mobility-auto-r-d-testing-vehicles-lithium-ion-battery-budget-11797932464609.html",
         "source": "Mint economy",
@@ -1378,115 +1471,11 @@
           "Macro"
         ],
         "tone": "·"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Adani-Gangwal Airline Deal? What We Know About the New Aviation Venture",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-gangwal-airline-deal-what-we-know-about-the-new-aviation-venture/videoshow/136953773.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "India's push to insure every vehicle: What stricter compliance could mean for two-wheeler owners?",
-        "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/indias-push-to-insure-every-vehicle-what-stricter-compliance-could-mean-for-two-wheeler-owners/articleshow/136922096.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Auto",
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "NDMC to assess low-emission zones in markets, prepare EV transition roadmap",
-        "url": "https://economictimes.indiatimes.com/industry/renewables/ndmc-to-assess-low-emission-zones-in-markets-prepare-ev-transition-roadmap/articleshow/136945344.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Auto"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Indian banks face worst cash crunch since 2010 on tax drain",
-        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain/articleshow/136944073.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "India's oil map after Hormuz: More suppliers, a bigger bill and the same dependence",
-        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-map-after-hormuz-more-suppliers-a-bigger-bill-and-the-same-dependence/freeform/136941684/",
-        "source": "ET industry",
-        "sectors": [
-          "Oil & gas",
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Jhunjhunwala-backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136936277.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
-        "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-rbi-consults-banks-on-rebuilding-fx-reserves-without-hurting-rupee-sources-say/articleshow/136944532.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Banks & NBFC",
-          "Rupee & FX"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Why IndiGo is betting on Tanzania, its fourth African destination",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/why-indigo-is-betting-on-tanzania-its-fourth-african-destination/videoshow/136922604.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "We went inside the building where Air India trains its crew",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/we-went-inside-the-building-where-air-india-trains-its-crew/videoshow/136922077.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Telecom",
-          "Aviation & travel"
-        ],
-        "tone": "·"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-12-26",
+    "fetched": "2026-12-27",
     "press": [
       {
         "date": "2026-12-25",
@@ -1568,7 +1557,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2026-12-26",
+    "fetched": "2026-12-27",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
