@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -82,72 +82,95 @@
       "Russia-Ukraine (2022- )"
     ],
     "hold_prob": 0.38,
-    "signals": []
+    "signals": [
+      {
+        "date": "2026-12-31",
+        "kind": "hawkish",
+        "weight": "weak",
+        "note": "GDELT tone: 1 hawkish vs 0 dovish headlines (3d)",
+        "source": "gdelt-heuristic"
+      }
+    ]
   },
   "market": {
-    "brent": {
-      "last": 86.25,
-      "chg_pct": -3.49
-    },
     "usdinr": {
-      "last": 93.69,
-      "chg_pct": 0.2
+      "last": 93.73,
+      "chg_pct": 0.17
     },
     "indiavix": {
-      "last": 13.61,
-      "chg_pct": 3.91
+      "last": 13.45,
+      "chg_pct": 0.45
     },
     "dxy": {
-      "last": 106.78,
-      "chg_pct": -0.03
+      "last": 107.18,
+      "chg_pct": 0.16
     },
     "us10y": {
       "last": 5.06,
-      "chg_pct": 0.56
+      "chg_pct": -0.16
     },
-    "fetched": "2026-12-30"
+    "fetched": "2026-12-31"
   },
   "headlines": {
     "iran": [
       {
-        "date": "2026-12-29",
-        "title": "Iran reports three tankers hit naval mines in Strait of Hormuz",
-        "domain": "trend.az",
-        "url": "https://www.trend.az/iran/4262440.html"
+        "date": "2026-12-31",
+        "title": "IDF reveals scope of 2026 operations across Iran , Gaza , and Lebanon",
+        "domain": "jpost.com",
+        "url": "https://www.jpost.com/israel-news/defense-news/article-919881"
       },
       {
-        "date": "2026-12-29",
-        "title": "Iran Reiterates Seven Preconditions for Talks After US Proposal for Direct Negotiations",
-        "domain": "newsroomamerica.com",
-        "url": "https://newsroomamerica.com/a/VY98gRJButaJCunIJqa8QI09Y0v/iran-reiterates-seven-preconditions-for-talks-after-us-proposal-for-direct.html"
+        "date": "2026-12-31",
+        "title": "the US President considers new major attack on Iran",
+        "domain": "israelherald.com",
+        "url": "http://www.israelherald.com/news/279534772/trump-considers-new-major-attack-on-iran-media"
       },
       {
-        "date": "2026-12-29",
-        "title": "Israel bombs eastern Lebanon a day after killing Hezbollah commander",
-        "domain": "tamilguardian.com",
-        "url": "https://www.tamilguardian.com/content/israel-bombs-eastern-lebanon-day-after-killing-hezbollah-commander"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Middle East in 2026 : How Washington war with Iran reshaped the region",
-        "domain": "iraqsun.com",
-        "url": "http://www.iraqsun.com/news/279530503/middle-east-in-2026-how-washington-war-with-iran-reshaped-the-region"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "The Iran war tested crypto . Here how Dubai and bitcoin fared",
-        "domain": "cnbc.com",
-        "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Arab News | 2026 Year in Review : How Hezbollah confrontation shifted from Israel to Lebanese state",
-        "domain": "arabnews.com",
-        "url": "https://www.arabnews.com/middle-east/2026-year-in-review-how-hezbollahs-confrontation-shifted-from-israel-to-lebanese-state-3018086"
+        "date": "2026-12-31",
+        "title": "A sad , sick joke : Schumer picks pro - Israel Fetterman for top Senate panel | Military News",
+        "domain": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel"
       }
     ],
-    "india_us": [],
-    "fetched": "2026-12-29"
+    "india_us": [
+      {
+        "date": "2026-12-31",
+        "title": "MHA : Eliminating Naxalism , Setting Target For Drug - Free India Among Key Achievements In 2026",
+        "domain": "dailyexcelsior.com",
+        "url": "https://www.dailyexcelsior.com/mha-eliminating-naxalism-setting-target-for-drug-free-india-among-key-achievements-in-2026/"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Padma Rao Sundarji | India New Trade Push : Big Deals or Plain Hype ?",
+        "domain": "asianage.com",
+        "url": "https://www.asianage.com/opinion/columnists/padma-rao-sundarji-indias-new-trade-push-big-deals-or-plain-hype-2018757"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "From US to united kingdom : Why 2026 was India year of trade breakthroughs and what next in 2027",
+        "domain": "moneycontrol.com",
+        "url": "https://www.moneycontrol.com/news/business/from-us-to-uk-why-2026-was-india-s-year-of-trade-breakthroughs-and-what-s-next-in-2027-14110133.html"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Drop in India Effective Tariff Rate Could Provide a Boost to Textiles and Apparel",
+        "domain": "wwd.com",
+        "url": "https://wwd.com/sourcing-journal/trade/india-effective-tariff-rate-textiles-apparel-trade-agreement-exports-1239515609/"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "India Foreign Policy 2026 : A Year of Diplomatic Storms , Strategic Gains and Global Ambitions – The Indian Awaaz",
+        "domain": "theindianawaaz.com",
+        "url": "https://theindianawaaz.com/indias-foreign-policy-2026-a-year-of-diplomatic-storms-strategic-gains-and-global-ambitions/"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "India trade deals in 2026 : EU signed , united kingdom in force , US still pending",
+        "domain": "siasat.com",
+        "url": "https://www.siasat.com/indias-trade-deals-in-2026-eu-signed-uk-in-force-us-still-pending-3607640/"
+      }
+    ],
+    "fetched": "2026-12-31"
   },
   "schema": 2,
   "rates": {
@@ -521,7 +544,7 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2026-12-30",
+    "fetched": "2026-12-31",
     "upcoming": [
       {
         "date": "2027-01-12",
@@ -665,10 +688,10 @@
       }
     ],
     "load": {
-      "2026-12-30": 4,
       "2026-12-31": 2,
       "2027-01-01": 1,
       "2027-01-02": 1,
+      "2027-01-06": 1,
       "2027-01-07": 2,
       "2027-01-08": 1,
       "2027-01-11": 3,
@@ -677,12 +700,12 @@
       "2027-01-14": 4,
       "2027-01-16": 5,
       "2027-01-18": 1,
-      "2027-01-19": 4,
-      "2027-01-20": 2,
+      "2027-01-19": 5,
+      "2027-01-20": 3,
       "2027-01-21": 5,
       "2027-01-22": 5,
       "2027-01-23": 3,
-      "2027-01-25": 2,
+      "2027-01-25": 3,
       "2027-01-27": 2,
       "2027-01-28": 9,
       "2027-01-29": 6,
@@ -693,7 +716,7 @@
       "2027-02-04": 1,
       "2027-02-05": 3,
       "2027-02-10": 5,
-      "2027-02-12": 1
+      "2027-02-12": 2
     },
     "reported": [
       {
@@ -713,8 +736,248 @@
     ]
   },
   "sector_news": {
-    "fetched": "2026-12-30",
+    "fetched": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "title": "Adani Wind's 5-MW turbine gets MNRE nod, bags 1,000 MW orders",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/adani-winds-5-mw-turbine-gets-mnre-nod-bags-1000-mw-orders/articleshow/137191846.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Banks & NBFC",
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "India proposes local battery storage equipment rules, would allow imported cells",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells/articleshow/137188565.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Dharamshala hotels witness 50-60% occupancy ahead of New Year, hoteliers expect tourist rush",
+        "url": "https://economictimes.indiatimes.com/industry/services/travel/dharamshala-hotels-witness-50-60-occupancy-ahead-of-new-year-hoteliers-expect-tourist-rush/articleshow/137185483.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Metals & mining",
+          "Textiles & exports"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+        "source": "ET markets",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Auto"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
+        "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "Power & renewables"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX",
+          "Oil & gas",
+          "FMCG & agri",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Oil & gas",
+          "FMCG & agri"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Stock Market Live Updates: Sensex gains 550 pts, Nifty above 25,200; metals, FMCG shine",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Metals & mining",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875691.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "India proposes local sourcing rules for battery storage equipment, allows cell imports",
+        "url": "https://www.thehindubusinessline.com/economy/india-proposes-local-sourcing-rules-for-battery-storage-equipment-allows-cell-imports/article71875410.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Farmers shift to best suited crops amid water scarcity",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Key rabi, zaid crops at stake as 413 Indian reservoirs are half-empty",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "EAM the external affairs minister reviews India's 2026 diplomatic achievements, calls it \"Year of Europe\" citing India-EU FTA",
+        "url": "https://www.thehindubusinessline.com/economy/eam-jaishankar-reviews-indias-2026-diplomatic-achievements-calls-it-year-of-europe-citing-india-eu-fta/article71875076.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Gold prices set for biggest slump since 2013: Gold loan borrowers face margin calls; could you lose pledged jewellery?",
+        "url": "https://www.livemint.com/economy/gold-prices-set-for-biggest-slump-since-2013-gold-loan-borrowers-face-margin-calls-could-you-lose-pledged-jewellery-11798688633593.html",
+        "source": "Mint economy",
+        "sectors": [
+          "FMCG & agri",
+          "Textiles & exports"
+        ],
+        "tone": "−"
+      },
       {
         "date": "2026-12-30",
         "title": "RBI asks banks to simulate cyberattacks as AI-powered threats mount: Report",
@@ -728,11 +991,114 @@
       },
       {
         "date": "2026-12-30",
+        "title": "How the great Indian power shift happened in 2026",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/how-the-great-indian-power-shift-happened-in-2026/freeform/137159344/",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
         "title": "UPI merchant payments grow 25.6% to Rs 9.6 trillion in November, 77% market share: Report",
         "url": "https://economictimes.indiatimes.com/industry/banking/finance/upi-merchant-payments-grow-25-6-to-rs-9-6-trillion-in-november-77-market-share-report/articleshow/137158357.cms",
         "source": "ET industry",
         "sectors": [
           "Banks & NBFC"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Contingency plans prepared for 263 districts across 15 states for El Nino-related drought risk, says Agriculture Minister",
+        "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms",
+        "source": "ET economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "FTA is not a trophy to be displayed; it's an instrument to be exploited: CRF",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/fta-is-not-a-trophy-to-be-displayed-its-an-instrument-to-be-exploited-crf/articleshow/137163885.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Three trade deals: What they mean on India's factory floors",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "India's 10-year bond posts best day in a week as oil retreats",
+        "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX",
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms",
+        "source": "ET markets",
+        "sectors": [
+          "IT",
+          "Auto"
         ],
         "tone": "·"
       },
@@ -790,9 +1156,19 @@
       },
       {
         "date": "2026-12-30",
-        "title": "Stock Market Live Updates: Sensex falls over 250 pts; Nifty below 25,200; pharma stocks slip",
+        "title": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags",
         "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
         "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Health & pharma: Resilience, in an action-packed year",
+        "url": "https://www.thehindubusinessline.com/economy/year-ender-health-amp-pharma-resilience-in-an-action-packed-year/article71872217.ece",
+        "source": "BusinessLine economy",
         "sectors": [
           "Pharma"
         ],
@@ -800,7 +1176,7 @@
       },
       {
         "date": "2026-12-30",
-        "title": "RoDTEP, RoSCTL export benefits set to expire on December 31, government yet to decide",
+        "title": "Last-minute RoDTEP, RoSCTL extensions leave exporters guessing",
         "url": "https://www.thehindubusinessline.com/economy/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/article71871720.ece",
         "source": "BusinessLine economy",
         "sectors": [
@@ -810,10 +1186,85 @@
       },
       {
         "date": "2026-12-30",
+        "title": "Coffee Board steps up support for small exporters, growers to comply with EUDR",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/coffee-board-steps-up-support-for-small-exporters-growers-to-comply-with-eudr/article71873213.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "High Malaysian stocks will likely rein in palm oil prices in 2027",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/high-malaysian-stocks-will-likely-rein-in-palm-oil-prices-in-2027/article71872935.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Indian economy shows resilience; remains exposed to AI-related risks: RBI",
+        "url": "https://www.thehindubusinessline.com/economy/indian-economy-shows-resilience-remains-exposed-to-ai-related-risks-rbi/article71872531.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Govt extends textile PLI application deadline by 2 months till Feb 28",
+        "url": "https://www.thehindubusinessline.com/economy/govt-extends-textile-pli-application-deadline-by-2-months-till-feb-28/article71872614.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports",
+          "Electronics & PLI"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Chennai Port achieves all-time record in pig iron export handling",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-achieves-all-time-record-in-pig-iron-export-handling/article71872405.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "India proposes 1% sustainable aviation fuel blending by 2027, rising to 20% by 2040",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/india-proposes-1-sustainable-aviation-fuel-blending-by-2027-rising-to-20-by-2040/article71872205.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
         "title": "Twitter India to get unutilised ITC refunds for providing marketing support to Singapore entity, rules GSTAT",
         "url": "https://www.thehindubusinessline.com/economy/twitter-india-to-get-unutilised-itc-refunds-for-providing-marketing-support-to-singapore-entity-rules-gstat/article71871278.ece",
         "source": "BusinessLine economy",
         "sectors": [
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Govt may consider new bullet train corridor in Budget 2027",
+        "url": "https://www.livemint.com/economy/railways-budget-2027-india-next-bullet-train-corridor-11798604974118.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Telecom",
           "Macro"
         ],
         "tone": "·"
@@ -956,118 +1407,6 @@
       },
       {
         "date": "2026-12-29",
-        "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas",
-          "Telecom"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Higher US yields, oil drag India bonds in muted trade",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Cement & infra"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Gold inches higher as investors await Fed minutes for rate clues",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues/articleshow/137125640.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Oil edges up as Hormuz attacks stoke supply concern",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Auto"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
         "title": "One crore residential rooftop solar systems can generate 1,000 BU in 25 years",
         "url": "https://www.thehindubusinessline.com/economy/one-crore-residential-rooftop-solar-systems-can-generate-1000-bu-in-25-years/article71869446.ece",
         "source": "BusinessLine economy",
@@ -1098,31 +1437,11 @@
       },
       {
         "date": "2026-12-29",
-        "title": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
         "title": "Thirty-four lakh beneficiaries under PM Surya Ghar receive zero electricity bills",
         "url": "https://www.thehindubusinessline.com/economy/policy/thirty-four-lakh-beneficiaries-under-pm-surya-ghar-receive-zero-electricity-bills/article71869320.ece",
         "source": "BusinessLine economy",
         "sectors": [
           "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Key rabi, zaid crops at stake as 413 Indian reservoirs are half-empty",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
         ],
         "tone": "·"
       },
@@ -1168,79 +1487,6 @@
           "Auto"
         ],
         "tone": "+"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Policies put electronics sector in top gear in 2026, exports to cross $60 billion by FY27-end",
-        "url": "https://www.thehindubusinessline.com/economy/policy/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-billion-by-fy27-end/article71867729.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports",
-          "Electronics & PLI"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Exports withstand global trade turbulence in 2026; focus shifts to FTA gains, diversification in 2027",
-        "url": "https://www.thehindubusinessline.com/economy/exports-withstand-global-trade-turbulence-in-2026-focus-shifts-to-fta-gains-diversification-in-2027/article71867614.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "4 flights cancelled at Lucknow airport due to fog, low visibility",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/4-flights-cancelled-at-lucknow-airport-due-to-fog-low-visibility/article71867618.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
-        "url": "https://www.thehindubusinessline.com/economy/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/article71867504.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri",
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Stock market tax revenue rises 8.4 times in 9 years, trade body seeks investor relief in Budget 2027",
-        "url": "https://www.thehindubusinessline.com/markets/stock-market-tax-revenue-rises-84-times-in-9-years-trade-body-seeks-investor-relief-in-budget-2027/article71867445.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "India boosts duty-free sugar imports after global prices slump",
-        "url": "https://www.thehindubusinessline.com/economy/india-boosts-duty-free-sugar-imports-after-global-prices-slump/article71867430.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri",
-          "Sugar & agri"
-        ],
-        "tone": "±"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Thanjavur civil enclave deferred over Tiruchi airport proximity; AAI seeks 441 acres for Vellore",
-        "url": "https://www.thehindubusinessline.com/news/national/thanjavur-civil-enclave-deferred-over-tiruchi-airport-proximity-aai-seeks-441-acres-for-vellore/article71867346.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
       },
       {
         "date": "2026-12-29",
@@ -1322,271 +1568,51 @@
           "Textiles & exports"
         ],
         "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Government shifts focus to highway upkeep, shipbuilding capacity expansion in 2027",
-        "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Cement & infra"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "India bonds hemmed in by oil risks, cash crunch",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Rupee fell the most in six months on slower FII inflow",
-        "url": "https://www.thehindubusinessline.com/money-and-banking/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Rupee & FX",
-          "Capital markets"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "IRCTC to operate Bharat Gaurav train from Madurai covering five pilgrimage destinations, including Ayodhya",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/irctc-to-operate-bharat-gaurav-train-from-madurai-covering-five-pilgrimage-destinations-including-ayodhya/article71865878.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Telecom"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "No official document from Kerala on excess ethanol in petrol: Oil Ministry",
-        "url": "https://www.thehindubusinessline.com/economy/no-official-document-from-kerala-on-excess-ethanol-in-petrol-oil-ministry/article71865929.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Oil & gas",
-          "Sugar & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Centre introduces Motor Vehicles (Amendment) Bill, 2026",
-        "url": "https://www.thehindubusinessline.com/news/centre-introduces-motor-vehicles-amendment-bill-2026/article71865764.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Auto"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "ALMM solar cell: Net metering, open access projects can submit time extension claims till January 15",
-        "url": "https://www.thehindubusinessline.com/economy/almm-solar-cell-net-metering-open-access-projects-can-submit-time-extension-claims-till-january-15/article71865778.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Indian poultry players seek access to broken rice from FCI stocks",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-poultry-players-seek-access-to-broken-rice-from-fci-stocks/article71865671.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/ex-citi-banker-pramit-jhaveri-onboards-akasa-air-as-minority-investor/article71862115.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri",
-          "Telecom"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "India's industrial output growth slows in November as manufacturing, mining lose steam",
-        "url": "https://www.livemint.com/economy/indias-industrial-output-growth-slows-to-2-8-in-november-11798438781181.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Metals & mining"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Budget may boost funds for ministries key to poverty reduction",
-        "url": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "India's oil &amp; gas sector in 2027: The big risks that haven't gone away",
-        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Generics &amp; innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds",
-        "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Pharma",
-          "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
-        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/cement-makers-ramp-up-capacity-as-slower-growth-fuel-costs-squeeze-margins/articleshow/137075468.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Cement & infra"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
-        "url": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
-        "url": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Fiscal data, auto sales, factory output: week-ahead numbers to track",
-        "url": "https://www.livemint.com/economy/india-economic-data-gst-auto-sales-fiscal-deficit-11798355645383.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Auto",
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-26",
-        "title": "J-K CM lauds swift response of Railways in maintaining connectivity between Jammu, Kashmir",
-        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/j-k-cm-lauds-swift-response-of-railways-in-maintaining-connectivity-between-jammu-kashmir/articleshow/137069565.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Railways"
-        ],
-        "tone": "·"
       }
     ]
   },
   "rbi_releases": {
-    "fetched": "2026-12-30",
+    "fetched": "2026-12-31",
     "press": [
+      {
+        "date": "2026-12-31",
+        "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Underwriting Auction for sale of Government Securities for &#8377;36,000 crore on January 01, 2027",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Money Market Operations as on December 30, 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "RBI releases the Financial Stability Report, December 2026",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Treasury Bills: Full Auction Result",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286"
+      },
       {
         "date": "2026-12-30",
         "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
         "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Money Market Operations as on December 29, 2026",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "State Government Securities - Full Auction Result",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276"
       }
     ],
     "notifications": [
@@ -1598,7 +1624,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2026-12-30",
+    "fetched": "2026-12-31",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
