@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "updated_by": "auto-refresh",
   "note": "Facts only. The daily 7AM-IST refresh rewrites this file; macro_events.py holds the logic and does all date math live (recurring prints, D-1/D-0 flags, the peace model). v2 keys: schedule, calendar, pending, sector_policy, earnings, sector_news, rbi_releases, index_members, rates. No personal names of officials anywhere (institution/role only).",
   "nse_holidays": [
@@ -81,16 +81,24 @@
       "Russia-Ukraine (2022- )"
     ],
     "hold_prob": 0.38,
-    "signals": []
+    "signals": [
+      {
+        "date": "2027-01-02",
+        "kind": "hawkish",
+        "weight": "medium",
+        "note": "GDELT tone: 6 hawkish vs 0 dovish headlines (3d)",
+        "source": "gdelt-heuristic"
+      }
+    ]
   },
   "market": {
     "usdinr": {
-      "last": 93.63,
-      "chg_pct": -0.06
+      "last": 93.55,
+      "chg_pct": -0.14
     },
     "indiavix": {
-      "last": 13.36,
-      "chg_pct": -0.09
+      "last": 13.37,
+      "chg_pct": -0.15
     },
     "dxy": {
       "last": 107.44,
@@ -100,68 +108,86 @@
       "last": 5.2,
       "chg_pct": 2.85
     },
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
   },
   "headlines": {
     "iran": [
       {
-        "date": "2026-12-31",
-        "title": "IDF reveals scope of 2026 operations across Iran , Gaza , and Lebanon",
-        "domain": "jpost.com",
-        "url": "https://www.jpost.com/israel-news/defense-news/article-919881"
+        "date": "2027-01-02",
+        "title": "U . S ., Israel renew Iran strikes , citing nuclear push , chemical weapons plots",
+        "domain": "mykxlg.com",
+        "url": "https://www.mykxlg.com/news/national/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_2013e0ab-2186-5f9f-9080-0a1ecc21a865.html"
       },
       {
-        "date": "2026-12-31",
-        "title": "the US President considers new major attack on Iran",
-        "domain": "israelherald.com",
-        "url": "http://www.israelherald.com/news/279534772/trump-considers-new-major-attack-on-iran-media"
+        "date": "2027-01-02",
+        "title": "TIMELINE : Key moments in the Iran war as US and Israel resume strikes",
+        "domain": "wcti12.com",
+        "url": "https://wcti12.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting"
       },
       {
-        "date": "2026-12-31",
-        "title": "A sad , sick joke : Schumer picks pro - Israel Fetterman for top Senate panel | Military News",
-        "domain": "aljazeera.com",
-        "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel"
+        "date": "2027-01-02",
+        "title": "US , Israel launch airstrikes against Iran as the US President reignites conflict – Ghanamma . com",
+        "domain": "ghanamma.com",
+        "url": "https://www.ghanamma.com/2027/01/02/us-israel-launch-airstrikes-against-iran-as-trump-reignites-conflict-3/"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "As US strikes Iran , White House claims Tehran assassination plot against the US President , senior officials",
+        "domain": "oklahomacitysun.com",
+        "url": "http://www.oklahomacitysun.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "Israeli Strikes Kill at Least 18 in Gaza on New Year Day",
+        "domain": "hngn.com",
+        "url": "https://www.hngn.com/articles/274289/20270101/israeli-strikes-kill-least-18-gaza-new-years-day.htm"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "US and Israel Strike Iran ; the US President Says Mojtaba Iran's leadership May Be Dead",
+        "domain": "hngn.com",
+        "url": "https://www.hngn.com/articles/274288/20270101/us-israel-launch-major-strikes-iran-tehran-fires-missiles.htm"
       }
     ],
     "india_us": [
       {
-        "date": "2026-12-31",
-        "title": "MHA : Eliminating Naxalism , Setting Target For Drug - Free India Among Key Achievements In 2026",
-        "domain": "dailyexcelsior.com",
-        "url": "https://www.dailyexcelsior.com/mha-eliminating-naxalism-setting-target-for-drug-free-india-among-key-achievements-in-2026/"
+        "date": "2027-01-02",
+        "title": "Former US NSA John Bolton says the US President good personal relationship with PM the Prime Minister has benefited India",
+        "domain": "newsindiatimes.com",
+        "url": "https://newsindiatimes.com/former-us-nsa-john-bolton-says-trumps-good-personal-relationship-with-pm-modi-has-benefited-india/"
       },
       {
-        "date": "2026-12-31",
-        "title": "Padma Rao Sundarji | India New Trade Push : Big Deals or Plain Hype ?",
-        "domain": "asianage.com",
-        "url": "https://www.asianage.com/opinion/columnists/padma-rao-sundarji-indias-new-trade-push-big-deals-or-plain-hype-2018757"
+        "date": "2027-01-01",
+        "title": "the US President says America is stronger , safer , wealthier in New Year message ; highlights India - US trade deal",
+        "domain": "newsindiatimes.com",
+        "url": "https://newsindiatimes.com/trump-says-america-is-stronger-safer-wealthier-in-new-year-message-highlights-india-us-trade-deal/"
       },
       {
-        "date": "2026-12-31",
-        "title": "From US to united kingdom : Why 2026 was India year of trade breakthroughs and what next in 2027",
-        "domain": "moneycontrol.com",
-        "url": "https://www.moneycontrol.com/news/business/from-us-to-uk-why-2026-was-india-s-year-of-trade-breakthroughs-and-what-s-next-in-2027-14110133.html"
+        "date": "2027-01-01",
+        "title": "Tariffs , the Snowbirds and infrastructure dominated Saskatchewan federal year | 620 CKRM - The Voice of Saskatchewan",
+        "domain": "620ckrm.com",
+        "url": "https://www.620ckrm.com/2027/01/01/tariffs-the-snowbirds-and-infrastructure-dominated-saskatchewans-federal-year/"
       },
       {
-        "date": "2026-12-30",
-        "title": "Drop in India Effective Tariff Rate Could Provide a Boost to Textiles and Apparel",
-        "domain": "wwd.com",
-        "url": "https://wwd.com/sourcing-journal/trade/india-effective-tariff-rate-textiles-apparel-trade-agreement-exports-1239515609/"
+        "date": "2027-01-01",
+        "title": "India is Real King of 2026 as three major trade deals announced in five days , says the commerce minister",
+        "domain": "australianherald.com",
+        "url": "http://www.australianherald.com/news/279537006/india-is-real-king-of-2026-as-three-major-trade-deals-announced-in-five-days-says-piyush-goyal"
       },
       {
-        "date": "2026-12-30",
-        "title": "India Foreign Policy 2026 : A Year of Diplomatic Storms , Strategic Gains and Global Ambitions – The Indian Awaaz",
-        "domain": "theindianawaaz.com",
-        "url": "https://theindianawaaz.com/indias-foreign-policy-2026-a-year-of-diplomatic-storms-strategic-gains-and-global-ambitions/"
+        "date": "2027-01-01",
+        "title": "the US President hikes tariffs on Canadian vehicles and parts to 35 % in trade war escalation",
+        "domain": "thejournal.ie",
+        "url": "https://www.thejournal.ie:443/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027/"
       },
       {
-        "date": "2026-12-30",
-        "title": "India trade deals in 2026 : EU signed , united kingdom in force , US still pending",
-        "domain": "siasat.com",
-        "url": "https://www.siasat.com/indias-trade-deals-in-2026-eu-signed-uk-in-force-us-still-pending-3607640/"
+        "date": "2027-01-01",
+        "title": "US - Ukraine - Russia Abu Dhabi Talks 2026 Explained : Key Outcomes , Prisoner Swaps , Donbas Dispute , India Stance and UPSC Pointers",
+        "domain": "educationtimes.com",
+        "url": "https://www.educationtimes.com/exams/upsc/us-ukraine-russia-abu-dhabi-talks-2026-explained-key-outcomes-prisoner-swaps-donbas-dispute-indias-stance-and-upsc-pointers/articleshow/137193630.cms"
       }
     ],
-    "fetched": "2026-12-31"
+    "fetched": "2027-01-02"
   },
   "schema": 2,
   "rates": {
@@ -535,8 +561,15 @@
   ],
   "earnings": {
     "season": "Q2 FY27",
-    "fetched": "2027-01-01",
+    "fetched": "2027-01-02",
     "upcoming": [
+      {
+        "date": "2027-01-09",
+        "symbol": "DMART",
+        "company": "Avenue Supermarts Ltd.",
+        "industry": "Consumer Services",
+        "index": "NIFTYNEXT50"
+      },
       {
         "date": "2027-01-12",
         "symbol": "HCLTECH",
@@ -700,25 +733,25 @@
       }
     ],
     "load": {
-      "2027-01-01": 1,
       "2027-01-02": 1,
       "2027-01-06": 1,
       "2027-01-07": 2,
-      "2027-01-08": 1,
+      "2027-01-08": 2,
+      "2027-01-09": 1,
       "2027-01-11": 3,
-      "2027-01-12": 4,
+      "2027-01-12": 5,
       "2027-01-13": 5,
       "2027-01-14": 5,
-      "2027-01-15": 1,
+      "2027-01-15": 2,
       "2027-01-16": 5,
-      "2027-01-18": 2,
+      "2027-01-18": 3,
       "2027-01-19": 6,
       "2027-01-20": 3,
-      "2027-01-21": 5,
+      "2027-01-21": 6,
       "2027-01-22": 5,
       "2027-01-23": 3,
-      "2027-01-25": 3,
-      "2027-01-27": 2,
+      "2027-01-25": 4,
+      "2027-01-27": 3,
       "2027-01-28": 10,
       "2027-01-29": 6,
       "2027-01-30": 1,
@@ -741,8 +774,165 @@
     ]
   },
   "sector_news": {
-    "fetched": "2027-01-01",
+    "fetched": "2027-01-02",
     "items": [
+      {
+        "date": "2027-01-02",
+        "title": "Starlink case: Can Indian user data safely entrusted to Musk? the railways & IT minister weighs in",
+        "url": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-case-can-indian-user-data-safely-entrusted-to-musk-ashwini-vaishnaw-weighs-in/articleshow/137241262.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Railways",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "Three wagons of coal-laden goods train derail near Raipur, no casualties",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/three-wagons-of-coal-laden-goods-train-derail-near-raipur-no-casualties/articleshow/137240337.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables",
+          "Railways",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Power & renewables"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+        "source": "ET economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Oil & gas",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms",
+        "source": "ET markets",
+        "sectors": [
+          "IT",
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "Dubai airport says some flights are delayed or cancelled",
+        "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "Beyond MSP and subsidies: Making Indian agriculture genuinely profitable",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-msp-and-subsidies-making-indian-agriculture-genuinely-profitable/article71880305.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/indian-railways-to-add-24-amrit-bharat-trains-boost-ticket-booking-capacity-six-fold/article71882502.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Railways",
+          "Telecom"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "BYD's global sales growth hits six-year low as competition squeezes EV giant",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Auto"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Commerce dept, textile ministry understood to be working on new RoDTEP framework for exporters: Sources",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/commerce-dept-textile-ministry-understood-to-be-working-on-new-rodtep-framework-for-exporters-sources/articleshow/137228378.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Sunil Kumar Singh takes charge as CBDT chairman, succeeds Agrawal",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/sunil-kumar-singh-takes-charge-as-cbdt-chairman-succeeds-agrawal/articleshow/137222941.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Aim higher, accelerate growth in 2027: Mahindra Group CEO Anish Shah to employees",
+        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/mahindra-group-ceo-anish-shah-urges-employees-to-aim-higher-and-accelerate-growth-in-2027/articleshow/137221248.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Auto"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Tata Motors' December CV sales rise 18% to 50,154 units",
+        "url": "https://economictimes.indiatimes.com/industry/auto/lcv-hcv/tata-motors-december-2026-commercial-vehicle-sales-rise-18-to-50154-units/articleshow/137220044.cms",
+        "source": "ET industry",
+        "sectors": [
+          "Auto"
+        ],
+        "tone": "·"
+      },
       {
         "date": "2027-01-01",
         "title": "Big inroads into smaller towns help EVs charge up auto sales",
@@ -771,6 +961,38 @@
         "source": "ET economy",
         "sectors": [
           "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Capital markets"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Banks & NBFC",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+        "source": "ET markets",
+        "sectors": [
+          "Rupee & FX",
+          "Oil & gas"
         ],
         "tone": "·"
       },
@@ -829,13 +1051,150 @@
       },
       {
         "date": "2027-01-01",
-        "title": "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,300; PSU bank stocks decline",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
-        "source": "ET markets",
+        "title": "GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals",
+        "url": "https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Auto",
+          "Macro"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Commerce and textiles ministries working on revamped RoDTEP after scheme expiry",
+        "url": "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "After petrol and ATF, diesel to attract nil windfall gain levy",
+        "url": "https://www.thehindubusinessline.com/economy/after-petrol-and-atf-diesel-to-attract-nil-windfall-gain-levy/article71880434.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas",
+          "Power & renewables"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Sugar & agri"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "RBI asks regional offices to explore restructuring agri-gold loans in drought-hit States",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-asks-regional-offices-to-explore-restructuring-agri-gold-loans-in-drought-hit-states/article71879961.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Banks & NBFC",
+          "FMCG & agri",
+          "Telecom"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Centre close to finalising new National Civil Aviation Policy",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/centre-close-to-finalising-new-national-civil-aviation-policy/article71880601.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "From AI to aircraft, Adani charts growth path; Mahindra calls for bold bets in 2027",
+        "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Auto"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Telangana targets alternative crops on 10 lakh acres this rabi",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "African raw cashew export curbs put Indian processors in a fix",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/african-raw-cashew-export-curbs-put-indian-processors-in-a-fix/article71880218.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Textiles & exports"
+        ],
+        "tone": "−"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "2026 Foreign capital floods Indian lenders; liquidity and cyber risks test 2027",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/2026-foreign-capital-floods-indian-lenders-liquidity-and-cyber-risks-test-2027/article71880024.ece",
+        "source": "BusinessLine economy",
         "sectors": [
           "Banks & NBFC"
         ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "CPCL, Chennai Port Authority discuss ship-to-ship crude transfer",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/cpcl-chennai-port-authority-discuss-ship-to-ship-crude-transfer/article71879923.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "India cuts windfall tax on diesel exports to zero",
+        "url": "https://www.thehindubusinessline.com/economy/india-cuts-windfall-tax-on-diesel-exports-to-zero/article71880012.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas",
+          "Power & renewables",
+          "Textiles & exports"
+        ],
         "tone": "−"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Cotton import duty waiver extension a New Year gift for textile industry; offers relief ahead of FTAs",
+        "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "FMCG & agri",
+          "Textiles & exports"
+        ],
+        "tone": "+"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027/article71879964.ece",
+        "source": "BusinessLine economy",
+        "sectors": [
+          "Oil & gas"
+        ],
+        "tone": "·"
       },
       {
         "date": "2027-01-01",
@@ -946,22 +1305,21 @@
       },
       {
         "date": "2027-01-01",
-        "title": "Cotton import duty waiver extension a New Year gift for textile industry; offers relief ahead of FTAs",
-        "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri",
-          "Textiles & exports"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2027-01-01",
         "title": "Air India appoints Sajin Mangalathu as Chief Digital and Technology Officer",
         "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-appoints-sajin-mangalathu-as-chief-digital-and-technology-officer/article71878225.ece",
         "source": "BusinessLine economy",
         "sectors": [
           "Aviation & travel"
+        ],
+        "tone": "·"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Imported Scotch whisky, vodka, &amp; gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
+        "url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
+        "source": "Mint economy",
+        "sectors": [
+          "Textiles & exports"
         ],
         "tone": "·"
       },
@@ -1187,81 +1545,6 @@
       },
       {
         "date": "2026-12-31",
-        "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Banks & NBFC",
-          "Power & renewables"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX",
-          "Oil & gas",
-          "FMCG & agri",
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Oil & gas",
-          "FMCG & agri"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
-        "source": "ET markets",
-        "sectors": [
-          "Rupee & FX"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
         "title": "Robust demand lifts Indian coffee exports to a new high in 2026",
         "url": "https://www.thehindubusinessline.com/economy/agri-business/robust-demand-lifts-indian-coffee-exports-to-a-new-high-in-2026/article71876817.ece",
         "source": "BusinessLine economy",
@@ -1324,257 +1607,11 @@
       },
       {
         "date": "2026-12-31",
-        "title": "IndiGo sees 'significant opportunities ahead'; to add 10 A321 XLRs in 2027",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-sees-significant-opportunities-ahead-to-add-10-a321-xlrs-in-2027/article71876816.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "New Year to see fresh tariff cuts under four FTAs, tighter e-commerce rules",
-        "url": "https://www.thehindubusinessline.com/economy/new-year-to-see-fresh-tariff-cuts-under-four-ftas-tighter-e-commerce-rules/article71876857.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Key rabi, zaid crops at stake as 413 Indian reservoirs are left with poor storage",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Manufacturing, quick commerce to drive demand for Grade A warehousing in 2027",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/manufacturing-quick-commerce-to-drive-demand-for-grade-a-c-in-2027/article71876158.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Realty"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "India notifies second phase of UK trade pact concessions from Jan 1; cuts import duties on whisky, beer, gin",
-        "url": "https://www.thehindubusinessline.com/economy/policy/india-notifies-second-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-import-duties-on-whisky-beer-gin/article71876203.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Finished steel imports rise 33.3% to 5.64 MT in April-November 2026",
-        "url": "https://www.thehindubusinessline.com/economy/finished-steel-imports-rise-333-to-564-mt-in-april-november-2026/article71876080.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Metals & mining"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Air India to introduce dedicated cargo product for sporting, entertainment events",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-introduce-dedicated-cargo-product-for-sporting-entertainment-events/article71875838.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Aviation & travel"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Indian rice export prices ease from 21-month high as demand slows",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-rice-export-prices-ease-from-21-month-high-as-demand-slows/article71875903.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri",
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "CMFRI study clears confusion over two hairtail species, to aid fisheries enforcement",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/cmfri-study-clears-confusion-over-two-hairtail-species-to-aid-fisheries-enforcement/article71875889.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Cement & infra"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Construction Equipment industry gears up for fresh investment cycle in 2027",
-        "url": "https://www.thehindubusinessline.com/economy/construction-equipment-industry-gears-up-for-fresh-investment-cycle-in-2027/article71875189.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Cement & infra"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875691.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Oil & gas"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "India proposes local sourcing rules for battery storage equipment, allows cell imports",
-        "url": "https://www.thehindubusinessline.com/economy/india-proposes-local-sourcing-rules-for-battery-storage-equipment-allows-cell-imports/article71875410.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "Power & renewables"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
-        "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
-        "source": "BusinessLine economy",
-        "sectors": [
-          "FMCG & agri"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
         "title": "the US President signs 15-year Chinese car ban: How will it affect billions in auto trade between US and China?",
         "url": "https://www.livemint.com/economy/trump-signs-15-year-chinese-car-ban-how-will-it-affect-billions-in-auto-trade-between-us-and-china-11798737766257.html",
         "source": "Mint economy",
         "sectors": [
           "Auto"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
-        "url": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "India's April-November fiscal deficit at 63.2% of full-year target on rising subsidy spend",
-        "url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Macro"
-        ],
-        "tone": "+"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "Gold prices set for biggest slump since 2013: Gold loan borrowers face margin calls; could you lose pledged jewellery?",
-        "url": "https://www.livemint.com/economy/gold-prices-set-for-biggest-slump-since-2013-gold-loan-borrowers-face-margin-calls-could-you-lose-pledged-jewellery-11798688633593.html",
-        "source": "Mint economy",
-        "sectors": [
-          "FMCG & agri",
-          "Textiles & exports"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "RBI asks banks to simulate cyberattacks as AI-powered threats mount: Report",
-        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report/articleshow/137161262.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Banks & NBFC",
-          "Power & renewables"
-        ],
-        "tone": "−"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "How the great Indian power shift happened in 2026",
-        "url": "https://economictimes.indiatimes.com/industry/renewables/how-the-great-indian-power-shift-happened-in-2026/freeform/137159344/",
-        "source": "ET industry",
-        "sectors": [
-          "Power & renewables"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "UPI merchant payments grow 25.6% to Rs 9.6 trillion in November, 77% market share: Report",
-        "url": "https://economictimes.indiatimes.com/industry/banking/finance/upi-merchant-payments-grow-25-6-to-rs-9-6-trillion-in-november-77-market-share-report/articleshow/137158357.cms",
-        "source": "ET industry",
-        "sectors": [
-          "Banks & NBFC"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Contingency plans prepared for 263 districts across 15 states for El Nino-related drought risk, says Agriculture Minister",
-        "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms",
-        "source": "ET economy",
-        "sectors": [
-          "FMCG & agri",
-          "Telecom"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "FTA is not a trophy to be displayed; it's an instrument to be exploited: CRF",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/fta-is-not-a-trophy-to-be-displayed-its-an-instrument-to-be-exploited-crf/articleshow/137163885.cms",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Three trade deals: What they mean on India's factory floors",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
-        "source": "ET economy",
-        "sectors": [
-          "Textiles & exports"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Govt may consider new bullet train corridor in Budget 2027",
-        "url": "https://www.livemint.com/economy/railways-budget-2027-india-next-bullet-train-corridor-11798604974118.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Telecom",
-          "Macro"
-        ],
-        "tone": "·"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Funding pressures, protection gap to test banks and insurers in 2027",
-        "url": "https://www.livemint.com/economy/funding-pressures-protection-gap-to-test-banks-and-insurers-in-2027-11797442335528.html",
-        "source": "Mint economy",
-        "sectors": [
-          "Banks & NBFC",
-          "Insurance"
         ],
         "tone": "−"
       }
@@ -1633,7 +1670,7 @@
     ]
   },
   "index_members": {
-    "fetched": "2027-01-01",
+    "fetched": "2027-01-02",
     "NIFTY50": [
       {
         "symbol": "ADANIENT",
